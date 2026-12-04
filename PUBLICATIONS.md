@@ -1,6 +1,6 @@
 # Publication discovery
 
-The existing CORE Lab bibliography is preserved in `publications.html`. New citations are stored in `_data/publications.json` and shown in the corresponding journal, conference, book chapter, or preprint section, with the latest three also shown on Research output. Discovery uses OpenAlex author identities; it does not scrape name matches or update patents and invited talks.
+The full bibliography, including imported and automatically discovered citations, is stored in `_data/publications.json` and shown in the corresponding journal, conference, book chapter, or preprint section, with the latest three also shown on Research output. Discovery uses OpenAlex author identities; it does not scrape name matches or update patents and invited talks.
 
 ## Schedule and activation
 
@@ -31,7 +31,7 @@ The script fetches all pages for Dr. Vermillion before writing. A failed request
 
 Check author identity, lab relevance, publisher title, DOI, venue, and online/issue year. OpenAlex metadata can contain formatting errors or assign an online year different from the journal issue. Six initial candidates were discovered locally; verify them before publishing.
 
-Deduplication uses DOI, normalized title, and OpenAlex work ID, including titles in the legacy bibliography. A published version is preferred to a same-title preprint within a run. Different-title versions may require manual resolution. Retracted, future-dated, and out-of-scope records are excluded.
+Deduplication uses DOI, normalized title, and OpenAlex work ID, including titles from the imported bibliography. A published version is preferred to a same-title preprint within a run. Different-title versions may require manual resolution. Retracted, future-dated, and out-of-scope records are excluded.
 
 Correct titles/venues directly in `_data/publications.json`. To reject an entry permanently, add its DOI, OpenAlex ID, or title to the appropriate `exclude` list in `_data/publication_sync.json` and remove the rejected entry from the data file. Merely deleting it can cause rediscovery. Preserve manual corrections in a review commit.
 

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "legacy-patents-1",
+    "title": "Systems and Methods for Autonomous Docking of Tethered Aerostats",
+    "authors": [
+      "Chris Vermillion",
+      "Ben Glass",
+      "Eph Lanford"
+    ],
+    "year": 2012,
+    "date": "2012-01-01",
+    "type": "patent",
+    "details": "Provisional Application Filed November, 2012."
+  },
+  {
+    "id": "legacy-patents-2",
+    "title": "Improved Aerostat System",
+    "authors": [
+      "Ben Glass",
+      "Chris Vermillion",
+      "Eph Lanford"
+    ],
+    "year": 2011,
+    "date": "2011-01-01",
+    "type": "patent",
+    "details": "Provisional Application Filed August, 2011."
+  },
+  {
+    "id": "legacy-patents-3",
+    "title": "Systems and Methods for Control of Tethered Aerostats",
+    "authors": [
+      "Chris Vermillion",
+      "Ben Glass",
+      "Andrew Goessling"
+    ],
+    "year": 2011,
+    "date": "2011-01-01",
+    "type": "patent",
+    "details": "Provisional Application Filed August, 2011."
+  },
+  {
+    "id": "legacy-patents-4",
+    "title": "Optimization-based Modular Control System",
+    "authors": [
+      "Chris Vermillion",
+      "Ken Butts",
+      "Jing Sun"
+    ],
+    "year": 2009,
+    "date": "2009-01-01",
+    "type": "patent",
+    "details": "U.S. Patent No. 7634323, Issued December, 2009."
+  },
+  {
+    "id": "legacy-patents-5",
+    "title": "Systems and Methods for Regulation of Engine Variables",
+    "authors": [
+      "Ken Butts",
+      "Chris Vermillion",
+      "Jing Sun"
+    ],
+    "year": 2010,
+    "date": "2010-01-01",
+    "type": "patent",
+    "details": "U.S. Patent No. 7660660, Issued February, 2010."
+  }
+]

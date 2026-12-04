@@ -13,7 +13,6 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
-from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -30,33 +29,6 @@ def doi_key(value):
 
 def orcid_key(value):
     return (value or '').rstrip('/').rsplit('/', 1)[-1]
-
-
-class Paragraphs(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.current = None
-        self.paragraphs = []
-
-    def handle_starttag(self, tag, attrs):
-        if tag == 'p':
-            self.current = []
-
-    def handle_data(self, data):
-        if self.current is not None:
-            self.current.append(data)
-
-    def handle_endtag(self, tag):
-        if tag == 'p' and self.current is not None:
-            self.paragraphs.append(''.join(self.current))
-            self.current = None
-
-
-def legacy_titles(source):
-    parser = Paragraphs()
-    parser.feed(source)
-    return {title_key(match.group(1)) for p in parser.paragraphs
-            for match in [re.search(r'[“"](.+?)[”"]', p)] if match}
 
 
 def atomic_json(path, value):
@@ -157,12 +129,12 @@ def entry(work):
             'url': ('https://doi.org/' + doi) if doi else safe_url(location.get('landing_page_url')) or work['id']}
 
 
-def discover(works, existing, legacy, config, today):
+def discover(works, existing, config, today):
     # Retain reviewed entries, including manual corrections and items absent from a later API response.
     result = list(existing)
     ids = {e['id'] for e in existing}
     dois = {doi_key(e.get('doi')) for e in existing if e.get('doi')}
-    titles = legacy | {title_key(e['title']) for e in existing}
+    titles = {title_key(e['title']) for e in existing}
     added = []
     # Prefer published records over preprints of the same title.
     works = sorted(works, key=lambda w: (w.get('type') == 'preprint', not bool(w.get('doi')), w['id']))
@@ -190,7 +162,6 @@ def main(argv=None):
     args = parser.parse_args(argv)
     roster = json.loads((ROOT / '_data/authors.json').read_text())
     config = json.loads((ROOT / '_data/publication_sync.json').read_text())
-    legacy = legacy_titles((ROOT / 'publications.html').read_text())
     existing = json.loads(args.output.read_text()) if args.output.exists() else []
     if args.offline:
         works = json.loads(args.offline.read_text())
@@ -200,7 +171,7 @@ def main(argv=None):
             if orcid_key(author.get('orcid')) == orcid_key(config['required_coauthor_orcid']):
                 works.extend(client.works(author, config['from_date']))
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
-    result, added = discover(works, existing, legacy, config, today)
+    result, added = discover(works, existing, config, today)
     changed = atomic_json(args.output, result)
     lines = ['# Publication update review', '',
              f'{len(added)} new records discovered. Existing bibliography entries and reviewed additions are preserved.', '',
