@@ -1,0 +1,14 @@
+{% assign profile = site.data.student_profiles[include.name] %}
+{% if profile.github or profile.scholar or profile.linkedin or profile.website %}
+<p class="student-profile-links">
+  {% assign fields = 'github,scholar,linkedin,website' | split: ',' %}
+  {% assign labels = 'GitHub,Google Scholar,LinkedIn,Personal website' | split: ',' %}
+  {% assign separator = '' %}
+  {% for field in fields %}
+    {% if profile[field] %}
+      {{ separator }}<a href="{{ profile[field] | escape }}" aria-label="{{ labels[forloop.index0] | escape }} for {{ include.name | escape }}">{{ labels[forloop.index0] }}</a>
+      {% assign separator = ' · ' %}
+    {% endif %}
+  {% endfor %}
+</p>
+{% endif %}

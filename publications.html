@@ -4,12 +4,6 @@ permalink: /publications/
 source_url: https://corelab.engin.umich.edu/products-of-research/publications/
 ---
 <h1>Publications</h1>
-{% if site.data.publications.size > 0 %}
-<section aria-labelledby="recent-publications" class="publication-additions">
-  <h2 id="recent-publications">Recent Publications</h2>
-  {% for publication in site.data.publications %}{% include publication.html publication=publication %}{% endfor %}
-</section>
-{% endif %}
 <div class="source-content">
 
 		<!---ACF CTA fields here -->
@@ -23,7 +17,16 @@ source_url: https://corelab.engin.umich.edu/products-of-research/publications/
 
 
 
+{% assign preprints = site.data.publications | where: "type", "preprint" %}
+{% if preprints.size > 0 %}
+<h2>Preprints</h2>
+{% for publication in preprints %}{% include publication.html publication=publication %}{% endfor %}
+{% endif %}
+
 <h2 class="wp-block-heading has-medium-font-size"><strong>Book Chapter:</strong></h2>
+{% for publication in site.data.publications %}
+  {% if publication.type == 'book-chapter' %}{% include publication.html publication=publication %}{% endif %}
+{% endfor %}
 
 
 
@@ -32,6 +35,9 @@ source_url: https://corelab.engin.umich.edu/products-of-research/publications/
 
 
 <h2 class="wp-block-heading has-medium-font-size"><strong>Journal/Magazine Publications:</strong></h2>
+{% for publication in site.data.publications %}
+  {% if publication.type == 'article' or publication.type == 'review' %}{% include publication.html publication=publication %}{% endif %}
+{% endfor %}
 
 
 
@@ -248,6 +254,9 @@ source_url: https://corelab.engin.umich.edu/products-of-research/publications/
 
 
 <h2 class="wp-block-heading has-medium-font-size"><strong>Conference Publications:</strong></h2>
+{% for publication in site.data.publications %}
+  {% if publication.type == 'conference-paper' or publication.type == 'proceedings-article' %}{% include publication.html publication=publication %}{% endif %}
+{% endfor %}
 
 
 

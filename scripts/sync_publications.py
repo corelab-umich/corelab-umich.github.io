@@ -99,10 +99,10 @@ class OpenAlex:
             selector = 'authorships.author.id:' + identifier
         else:
             raise ValueError(f"Enabled author {author['name']} has no verified identifier")
-        filters = [selector, 'from_publication_date:' + start_date]
-        if author.get('from_date'):
-            filters.append('from_publication_date:' + max(start_date, author['from_date']))
-            filters.pop(1)
+        filters = [selector]
+        earliest = max(filter(None, (start_date, author.get('from_date'))), default=None)
+        if earliest:
+            filters.append('from_publication_date:' + earliest)
         if author.get('to_date'):
             filters.append('to_publication_date:' + author['to_date'])
         params = {'filter': ','.join(filters), 'sort': 'publication_date:desc', 'per_page': 100, 'cursor': '*'}
@@ -130,7 +130,7 @@ def eligible(work, config, today):
     if work.get('type') not in config['types'] or work.get('is_retracted'):
         return False
     date = work.get('publication_date')
-    if not date or date < config['from_date'] or date > today:
+    if not date or (config.get('from_date') and date < config['from_date']) or date > today:
         return False
     excluded = config.get('exclude', {})
     if work['id'] in excluded.get('openalex_ids', []) or doi_key(work.get('doi')) in {doi_key(x) for x in excluded.get('dois', [])}:
@@ -197,7 +197,7 @@ def main(argv=None):
     else:
         client, works = OpenAlex(), []
         for author in roster:
-            if author['enabled']:
+            if orcid_key(author.get('orcid')) == orcid_key(config['required_coauthor_orcid']):
                 works.extend(client.works(author, config['from_date']))
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     result, added = discover(works, existing, legacy, config, today)

@@ -1,8 +1,10 @@
 {
-  "from_date": "2025-01-01",
+  "from_date": null,
   "required_coauthor_orcid": "0000-0001-9481-6956",
   "types": [
     "article",
+    "review",
+    "conference-paper",
     "proceedings-article",
     "book-chapter",
     "preprint"
