@@ -209,6 +209,24 @@
     "url": "https://doi.org/10.1016/j.energy.2025.139660"
   },
   {
+    "id": "legacy-publications-C1",
+    "title": "Clarity-Driven Ergodic Control for Persistent Tip-and-Cue Missions with Synchronized Rendezvous",
+    "authors": [
+      "David Li",
+      "Kavin M. Govindarajan",
+      "Chris Vermillion"
+    ],
+    "year": 2025,
+    "date": "2025-12-09",
+    "type": "conference-paper",
+    "doi": "10.1109/cdc57313.2025.11313015",
+    "url": "https://doi.org/10.1109/cdc57313.2025.11313015",
+    "venue": "2025 IEEE 64th Conference on Decision and Control (CDC)",
+    "volume": null,
+    "issue": null,
+    "pages": "6394–6399"
+  },
+  {
     "id": "https://openalex.org/W4416210889",
     "doi": "10.1115/1.4070410",
     "title": "Designing Renewables for an Uncertain World: Adaptive Co-Design Formulation and Marine Energy Case Study",
@@ -267,6 +285,67 @@
     "url": "https://doi.org/10.1109/ccta53793.2025.11151407"
   },
   {
+    "id": "legacy-publications-C3",
+    "title": "Fusion of Indirect Methods and Iterative Learning for Persistent Velocity Trajectory Optimization of a Sustainably Powered Autonomous Surface Vessel",
+    "authors": [
+      "Kavin Govindarajan",
+      "Devansh R. Agrawal",
+      "Dimitra Panagou",
+      "Chris Vermillion"
+    ],
+    "year": 2025,
+    "date": "2025-08-25",
+    "type": "conference-paper",
+    "doi": "10.1109/ccta53793.2025.11151452",
+    "url": "https://doi.org/10.1109/ccta53793.2025.11151452",
+    "venue": "IEEE Conference on Control Technology and Applications (CCTA)",
+    "volume": null,
+    "issue": null,
+    "pages": "939–945"
+  },
+  {
+    "id": "legacy-publications-C2",
+    "title": "Extremum Seeking-Based Power Maximization in a Wave-Driven Glider",
+    "authors": [
+      "Limeng Liu",
+      "Carson M. McGuire",
+      "Hosam K. Fathy",
+      "Matthew J. Bryant",
+      "Chris Vermillion"
+    ],
+    "year": 2025,
+    "date": "2025-08-25",
+    "type": "conference-paper",
+    "doi": "10.1109/ccta53793.2025.11151344",
+    "url": "https://doi.org/10.1109/ccta53793.2025.11151344",
+    "venue": "IEEE Conference on Control Technology and Applications (CCTA)",
+    "volume": null,
+    "issue": null,
+    "pages": "364–370"
+  },
+  {
+    "id": "legacy-publications-C4",
+    "title": "Characterization of Human Driving Behaviors in Shared Vehicle Control Based on Level-k Cognitive Modeling",
+    "authors": [
+      "Aleksandra Dudek",
+      "Patrick Linford",
+      "Ian Holbrook",
+      "Scott James",
+      "Matthew Castanier",
+      "Chris Vermillion",
+      "Kira Barton"
+    ],
+    "year": 2025,
+    "date": "2025-07-08",
+    "type": "conference-paper",
+    "doi": "10.23919/acc63710.2025.11108032",
+    "url": "https://doi.org/10.23919/acc63710.2025.11108032",
+    "venue": "2025 American Control Conference (ACC)",
+    "volume": null,
+    "issue": null,
+    "pages": "3004–3009"
+  },
+  {
     "id": "https://openalex.org/W4410491881",
     "doi": "10.1109/tcst.2025.3566255",
     "title": "Switching Economic Iterative Learning for Combined Path and Power Take-Off Control of a Drag-Powered Underwater Kite",
@@ -284,12 +363,38 @@
     "url": "https://doi.org/10.1109/tcst.2025.3566255"
   },
   {
+    "id": "legacy-publications-J1",
+    "title": "Analysis and Experimental Validation of a Low-Complexity Enhanced Orientation-Based Controller for Tethered Energy-Harvesting Systems",
+    "authors": [
+      "Jacob B. Fine",
+      "Peter J. Newell",
+      "Kavin Govindarajan",
+      "Carson M. McGuire",
+      "Paul Paris",
+      "Gabriel Matthias",
+      "Mary Maceda",
+      "Jeremy Baxter",
+      "Kenneth O. Granlund",
+      "Matthew J. Bryant",
+      "Christopher Vermillion"
+    ],
+    "year": 2025,
+    "date": "2025-04-28",
+    "type": "article",
+    "doi": "10.1109/tcst.2025.3558870",
+    "url": "https://doi.org/10.1109/tcst.2025.3558870",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "33",
+    "issue": "5",
+    "pages": "1743–1756"
+  },
+  {
     "id": "legacy-publications-J2",
     "title": "Optimal Cyclic Control of a Structurally Constrained Morphing Energy-Harvesting Kite Using an Experimentally Validated Simulation Model",
     "authors": [
-      "Jacob Fine",
-      "Carson McGuire",
-      "Vinson Williams",
+      "Jacob B. Fine",
+      "Carson M. McGuire",
+      "Vinson O. Williams",
       "Michael Jenkins",
       "Hannah McDaniel",
       "Maya Keele",
@@ -298,101 +403,32 @@
       "Chris Vermillion"
     ],
     "year": 2025,
-    "date": "2025-01-01",
+    "date": "2025-03-01",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 33, Issue 2, 2025."
+    "doi": "10.1109/tcst.2024.3520438",
+    "url": "https://doi.org/10.1109/tcst.2024.3520438",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "33",
+    "issue": "2",
+    "pages": "744–759"
   },
   {
-    "id": "legacy-publications-C3",
-    "title": "Fusion of Indirect Methods and Iterative Learning for Persistent Velocity Trajectory Optimization of a Sustainably Powered Autonomous Surface Vessel",
+    "id": "legacy-publications-C6",
+    "title": "Implications of Structural and Buoyancy Constraints on the Design of Marine Hydrokinetic Energy-Harvesting Kites",
     "authors": [
-      "Kavin Govindarajan",
-      "Devansh Agrawal",
-      "Dimitra Panagou",
-      "Chris Vermillion"
-    ],
-    "year": 2025,
-    "date": "2025-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2025 IEEE Conference on Control Technology and Applications, San Diego, CA."
-  },
-  {
-    "id": "legacy-publications-C2",
-    "title": "Extremum Seeking-Based Power Maximization in a Wave-Driven Glider",
-    "authors": [
-      "Limeng Liu",
-      "Carson McGuire",
-      "Hosam Fathy",
-      "Matthew Bryant",
-      "Chris Vermillion"
-    ],
-    "year": 2025,
-    "date": "2025-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2025 IEEE Conference on Control Technology and Applications, San Diego, CA."
-  },
-  {
-    "id": "legacy-publications-J3",
-    "title": "Drag-Mitigating Dynamic Flight Path Design and Sensitivity Analysis for an Ultra-Long Tether Underwater Kite",
-    "authors": [
-      "Andrew Abney",
-      "Jacob Fine",
-      "Chris Vermillion"
-    ],
-    "year": 2025,
-    "date": "2025-01-01",
-    "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 147, Issue 1, 2025."
-  },
-  {
-    "id": "legacy-publications-C1",
-    "title": "Clarity-Driven Ergodic Control for Persistent Tip-and-Cue Missions with Synchronized Rendezvous",
-    "authors": [
-      "David Li",
-      "Kavin Govindarajan",
-      "Chris Vermillion"
-    ],
-    "year": 2025,
-    "date": "2025-01-01",
-    "type": "conference-paper",
-    "details": "Accepted to the 2025 IEEE Conference on Decision and Control, Rio de Janeiro, Brazil."
-  },
-  {
-    "id": "legacy-publications-C4",
-    "title": "Characterization of Human Driving Behaviors in Shared Vehicle Control Based on Level-k Cognitive Modeling",
-    "authors": [
-      "Aleksandra Dudek",
-      "Patrick Linford",
-      "Ian Holbrook",
-      "Scott James",
-      "Matt Castanier",
-      "Chris Vermillion"
-    ],
-    "year": 2025,
-    "date": "2025-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2025 American Control Conference, Denver, CO."
-  },
-  {
-    "id": "legacy-publications-J1",
-    "title": "Analysis and Experimental Validation of a Low-Complexity Enhanced Orientation-Based Controller for Tethered Energy-Harvesting Systems",
-    "authors": [
-      "Jacob Fine",
-      "Peter Newell",
-      "Kavin Govindarajan",
-      "Carson McGuire",
-      "Paul Paris",
-      "Gabriel Matthias",
       "Mary Maceda",
-      "Jonathan Baxter",
-      "Kenneth Granlund",
       "Matthew Bryant",
-      "Chris Vermillion"
+      "Christopher Vermillion"
     ],
-    "year": 2025,
-    "date": "2025-01-01",
-    "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 33, Issue 5, 2025."
+    "year": 2024,
+    "date": "2024-09-23",
+    "type": "conference-paper",
+    "doi": "10.1109/oceans55160.2024.10754054",
+    "url": "https://doi.org/10.1109/oceans55160.2024.10754054",
+    "venue": "OCEANS 2024 - Halifax",
+    "volume": null,
+    "issue": null,
+    "pages": "1–9"
   },
   {
     "id": "https://openalex.org/W4401416725",
@@ -414,93 +450,156 @@
     "url": "https://doi.org/10.1109/icra57147.2024.10611286"
   },
   {
-    "id": "legacy-publications-J5",
-    "title": "Integrated Physical Design, Control Design, and Site Selection for an Underwater Energy-Harvesting Kite System",
-    "authors": [
-      "Kartik Naik",
-      "Chris Vermillion"
-    ],
-    "year": 2024,
-    "date": "2024-01-01",
-    "type": "article",
-    "details": "Renewable Energy, Vol. 220, 2024."
-  },
-  {
-    "id": "legacy-publications-C6",
-    "title": "Implications of Structural and Buoyancy Constraints on the Design of Marine Hydrokinetic Energy-Harvesting Kites",
-    "authors": [
-      "Mary Maceda",
-      "Matthew Bryant",
-      "Chris Vermillion"
-    ],
-    "year": 2024,
-    "date": "2024-01-01",
-    "type": "conference-paper",
-    "details": "OCEANS 2024, Halifax, Nova Scotia."
-  },
-  {
     "id": "legacy-publications-J4",
     "title": "Experimental Validation of an Iterative Learning-Based Flight Trajectory Optimizer for an Underwater Kite",
     "authors": [
       "James Reed",
-      "Kartik Naik",
+      "Kartik Praful Naik",
       "Andrew Abney",
       "Dillon Herbert",
       "Jacob Fine",
       "Ashwin Vadlamannati",
       "James Morris",
       "Trip Taylor",
-      "Michael Muglia",
-      "Kenneth Granlund",
-      "Matthew Bryant",
+      "Mike Muglia",
+      "Kenneth O. Granlund",
+      "Matthew J. Bryant",
       "Chris Vermillion"
     ],
     "year": 2024,
-    "date": "2024-01-01",
+    "date": "2024-02-12",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 32, Issue 4, 2024."
+    "doi": "10.1109/tcst.2024.3359891",
+    "url": "https://doi.org/10.1109/tcst.2024.3359891",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "32",
+    "issue": "4",
+    "pages": "1240–1253"
   },
   {
     "id": "legacy-publications-C5",
     "title": "Co-Design for Real-Time Adaptability: Methodology and Wind Energy Case Study",
     "authors": [
-      "Jacob Fine",
+      "Jacob B. Fine",
       "Ian Holbrook",
       "Chris Vermillion"
     ],
     "year": 2024,
     "date": "2024-01-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2024 Modeling, Estimation, and Control Conference, Chicago, IL."
+    "doi": "10.1016/j.ifacol.2025.01.076",
+    "url": "https://doi.org/10.1016/j.ifacol.2025.01.076",
+    "venue": "IFAC-PapersOnLine",
+    "volume": "58",
+    "issue": "28",
+    "pages": "816–821"
   },
   {
-    "id": "legacy-publications-J11",
-    "title": "Stability and Performance of an Undersea Kite Operating in a Turbulent Flow Field",
+    "id": "legacy-publications-J3",
+    "title": "Drag-Mitigating Dynamic Flight Path Design and Sensitivity Analysis for an Ultra-Long Tether Underwater Kite",
+    "authors": [
+      "Andrew Abney",
+      "Jacob Fine",
+      "Chris Vermillion"
+    ],
+    "year": 2023,
+    "date": "2023-12-29",
+    "type": "article",
+    "doi": "10.1115/1.4064379",
+    "url": "https://doi.org/10.1115/1.4064379",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "147",
+    "issue": "1",
+    "pages": ""
+  },
+  {
+    "id": "legacy-publications-J6",
+    "title": "Dynamic Characterization, Flow Modeling, and Hierarchical Control of an Energy-Harvesting Underwater Kite in Realistic Ocean Conditions",
     "authors": [
       "James Reed",
-      "Andrew Abney",
-      "Kirti Mishra",
-      "Kartik Naik",
-      "Edmon Perkins",
+      "Mike Muglia",
+      "Mitchell Cobb",
       "Chris Vermillion"
     ],
     "year": 2023,
-    "date": "2023-01-01",
+    "date": "2023-12-20",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 31, Issue 4, 2023."
+    "doi": "10.36688/imej.6.91-107",
+    "url": "https://doi.org/10.36688/imej.6.91-107",
+    "venue": "International Marine Energy Journal",
+    "volume": "6",
+    "issue": "2",
+    "pages": "91–107"
   },
   {
-    "id": "legacy-publications-J10",
-    "title": "Recursive Gaussian Process-Based Adaptive Control of a Ducted Kite System for Tidal Energy Harvesting",
+    "id": "legacy-publications-J5",
+    "title": "Integrated physical design, control design, and site selection for an underwater energy-harvesting kite system",
     "authors": [
-      "Ayaz Siddiqui",
-      "Joe Deese",
+      "Kartik Praful Naik",
       "Chris Vermillion"
     ],
     "year": 2023,
-    "date": "2023-01-01",
+    "date": "2023-11-18",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 31, Issue 4, 2023."
+    "doi": "10.1016/j.renene.2023.119687",
+    "url": "https://doi.org/10.1016/j.renene.2023.119687",
+    "venue": "Renewable Energy",
+    "volume": "220",
+    "issue": null,
+    "pages": "119687"
+  },
+  {
+    "id": "legacy-publications-J7",
+    "title": "Persistent Mission Planning of an Energy-Harvesting Autonomous Underwater Vehicle for Gulf Stream Characterization",
+    "authors": [
+      "Ben Haydon",
+      "James Reed",
+      "Christopher Vermillion"
+    ],
+    "year": 2023,
+    "date": "2023-11-16",
+    "type": "article",
+    "doi": "10.1109/tcst.2023.3328105",
+    "url": "https://doi.org/10.1109/tcst.2023.3328105",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "32",
+    "issue": "2",
+    "pages": "653–662"
+  },
+  {
+    "id": "legacy-publications-C8",
+    "title": "Game Theoretic Wind Farm Control Based on Level-k Cognitive Modeling",
+    "authors": [
+      "Maxwell J. Wu",
+      "Chris Vermillion",
+      "Kira L. Barton"
+    ],
+    "year": 2023,
+    "date": "2023-08-16",
+    "type": "conference-paper",
+    "doi": "10.1109/ccta54093.2023.10252464",
+    "url": "https://doi.org/10.1109/ccta54093.2023.10252464",
+    "venue": "IEEE Conference on Control Technology and Applications (CCTA)",
+    "volume": "36",
+    "issue": null,
+    "pages": "934–940"
+  },
+  {
+    "id": "legacy-publications-C7",
+    "title": "Economic Cyclic Learning for Longitudinal Control of an Airborne Wind Energy System",
+    "authors": [
+      "James Reed",
+      "Chris Vermillion"
+    ],
+    "year": 2023,
+    "date": "2023-08-16",
+    "type": "conference-paper",
+    "doi": "10.1109/ccta54093.2023.10252533",
+    "url": "https://doi.org/10.1109/ccta54093.2023.10252533",
+    "venue": "IEEE Conference on Control Technology and Applications (CCTA)",
+    "volume": "pp",
+    "issue": null,
+    "pages": "201–207"
   },
   {
     "id": "legacy-publications-C10",
@@ -511,195 +610,332 @@
       "Chris Vermillion"
     ],
     "year": 2023,
-    "date": "2023-01-01",
+    "date": "2023-05-31",
     "type": "conference-paper",
-    "details": "Proceedings of the 2023 American Control Conference, San Diego, CA."
-  },
-  {
-    "id": "legacy-publications-J9",
-    "title": "Pool-Based Tow System for Testing Tethered Hydrokinetic Devices Being Developed to Harvest Energy from Ocean Currents",
-    "authors": [
-      "Ashwin Vadlamannati",
-      "Dillon Herbert",
-      "Kartik Naik",
-      "Sam Bryant",
-      "Mariah Mook",
-      "Zak Leonard",
-      "Andrew Abney",
-      "Sumedh Beknalkar",
-      "Matthew Bryant",
-      "Chris Vermillion",
-      "Kenneth Granlund",
-      "Andre Mazzoleni"
-    ],
-    "year": 2023,
-    "date": "2023-01-01",
-    "type": "article",
-    "details": "Marine Technology Society Journal, Vol. 57, Issue 1, pp. 88-97, 2023."
-  },
-  {
-    "id": "legacy-publications-J7",
-    "title": "Persistent Mission Planning of an Energy-Harvesting Autonomous Underwater Vehicle for Gulf Stream Characterization",
-    "authors": [
-      "Ben Haydon",
-      "James Reed",
-      "Chris Vermillion"
-    ],
-    "year": 2023,
-    "date": "2023-01-01",
-    "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 32, Issue 2, 2023."
-  },
-  {
-    "id": "legacy-publications-J12",
-    "title": "Pareto Optimal and Dual-Objective Geometric and Structural Design of an Underwater Kite for Closed-Loop Flight Performance",
-    "authors": [
-      "Kartik Naik",
-      "Sumedh Beknalkar",
-      "Andre Mazzoleni",
-      "Hosam Fathy",
-      "Chris Vermillion"
-    ],
-    "year": 2023,
-    "date": "2023-01-01",
-    "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 145, Issue 1, 2023."
+    "doi": "10.23919/acc55779.2023.10156048",
+    "url": "https://doi.org/10.23919/acc55779.2023.10156048",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "2077–2083"
   },
   {
     "id": "legacy-publications-C9",
     "title": "Optimal Cyclic Control of a Structurally Constrained Span-Morphing Underwater Kite in a Spatiotemporally Varying Flow",
     "authors": [
-      "Jacob Fine",
-      "Carson McGuire",
+      "Jacob B. Fine",
+      "Carson M. McGuire",
       "James Reed",
-      "Matthew Bryant",
+      "Matthew J. Bryant",
       "Chris Vermillion"
     ],
     "year": 2023,
-    "date": "2023-01-01",
+    "date": "2023-05-31",
     "type": "conference-paper",
-    "details": "Proceedings of the 2023 American Control Conference, San Diego, CA."
+    "doi": "10.23919/acc55779.2023.10155864",
+    "url": "https://doi.org/10.23919/acc55779.2023.10155864",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "2084–2090"
   },
   {
-    "id": "legacy-publications-C8",
-    "title": "Game Theoretic Wind Farm Control Based on Level-k Cognitive Modeling",
+    "id": "legacy-publications-J9",
+    "title": "Pool-Based Tow System for Testing Tethered Hydrokinetic Devices Being Developed to Harvest Energy From Ocean Currents",
     "authors": [
-      "Max Wu",
-      "Chris Vermillion",
-      "Kira Barton"
-    ],
-    "year": 2023,
-    "date": "2023-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2023 IEEE Conference on Control Technology and Applications, Barbados."
-  },
-  {
-    "id": "legacy-publications-C7",
-    "title": "Economic Cyclic Learning for Longitudinal Control of an Airborne Wind Energy System",
-    "authors": [
-      "James Reed",
-      "Chris Vermillion"
-    ],
-    "year": 2023,
-    "date": "2023-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2023 IEEE Conference on Control Technology and Applications, Barbados."
-  },
-  {
-    "id": "legacy-publications-J6",
-    "title": "Dynamic Characterization, Flow Modeling, and Hierarchical Control of an Energy-Harvesting Underwater Kite in Realistic Ocean Conditions",
-    "authors": [
-      "James Reed",
-      "Michael Muglia",
-      "Mitchell Cobb",
-      "Chris Vermillion"
-    ],
-    "year": 2023,
-    "date": "2023-01-01",
-    "type": "article",
-    "details": "International Marine Energy Journal, Vol. 6, Issue 2, pp. 91-107, 2023."
-  },
-  {
-    "id": "legacy-publications-J8",
-    "title": "Co-Optimization of the Spooling and Cross-Current Trajectories of an Energy Harvesting Marine Hydrokinetic Kite",
-    "authors": [
-      "Deba Bhattacharjee",
-      "Miguel Tiburcio",
-      "Daniel Opila",
-      "Chris Vermillion",
-      "Hosam Fathy"
-    ],
-    "year": 2023,
-    "date": "2023-01-01",
-    "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 145, Issue 7, 2023."
-  },
-  {
-    "id": "legacy-publications-C15",
-    "title": "Sensor Fusion Observer Design and Experimental Validation for an Underwater Kite",
-    "authors": [
-      "Zachary Leonard",
-      "Samuel Bryant",
-      "Kartik Naik",
-      "Andrew Abney",
+      "Ashwin Vadlamannati",
       "Dillon Herbert",
-      "Hosam Fathy",
-      "Kenneth Granlund",
-      "Andre Mazzoleni",
-      "Matthew Bryant",
+      "Kartik Praful Naik",
+      "Sam Bryant",
+      "Mariah Mook",
+      "Zak Leonard",
+      "Andrew Abney",
+      "Sumedh Sudhir Beknalkar",
+      "Matthew J. Bryant",
+      "Chris Vermillion",
+      "Kenneth O. Granlund",
+      "Andre P. Mazzoleni"
+    ],
+    "year": 2023,
+    "date": "2023-02-27",
+    "type": "article",
+    "doi": "10.4031/mtsj.57.1.11",
+    "url": "https://doi.org/10.4031/mtsj.57.1.11",
+    "venue": "Marine Technology Society Journal",
+    "volume": "57",
+    "issue": "1",
+    "pages": "88–97"
+  },
+  {
+    "id": "legacy-publications-J10",
+    "title": "Recursive Gaussian Process-Based Adaptive Control of a Ducted Kite System for Tidal Energy Harvesting",
+    "authors": [
+      "Ayaz Siddiqui",
+      "Joe Deese",
+      "Chris Vermillion"
+    ],
+    "year": 2023,
+    "date": "2023-02-17",
+    "type": "article",
+    "doi": "10.1109/tcst.2023.3243441",
+    "url": "https://doi.org/10.1109/tcst.2023.3243441",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "31",
+    "issue": "4",
+    "pages": "1949–1956"
+  },
+  {
+    "id": "legacy-publications-J11",
+    "title": "Stability and Performance of an Undersea Kite Operating in a Turbulent Flow Field",
+    "authors": [
+      "James Reed",
+      "Andrew Abney",
+      "Kirti Deo Mishra",
+      "Kartik Naik",
+      "Edmon Perkins",
+      "Chris Vermillion"
+    ],
+    "year": 2023,
+    "date": "2023-01-25",
+    "type": "article",
+    "doi": "10.1109/tcst.2023.3237614",
+    "url": "https://doi.org/10.1109/tcst.2023.3237614",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "31",
+    "issue": "4",
+    "pages": "1663–1678"
+  },
+  {
+    "id": "legacy-publications-C12",
+    "title": "Closed-Loop-Flight-Based Combined Geometric and Structural Wing Design optimization Framework for a Marine Hydrokinetic Energy Kite",
+    "authors": [
+      "Sumedh Sudhir Beknalkar",
+      "Kartik Praful Naik",
+      "Chris Vermillion",
+      "Andre P. Mazzoleni"
+    ],
+    "year": 2022,
+    "date": "2022-10-17",
+    "type": "conference-paper",
+    "doi": "10.1109/oceans47191.2022.9977369",
+    "url": "https://doi.org/10.1109/oceans47191.2022.9977369",
+    "venue": "OCEANS 2022, Hampton Roads",
+    "volume": "2019",
+    "issue": null,
+    "pages": "1–10"
+  },
+  {
+    "id": "legacy-publications-J12",
+    "title": "Pareto Optimal and Dual-Objective Geometric and Structural Design of an Underwater Kite for Closed-Loop Flight Performance",
+    "authors": [
+      "Kartik Praful Naik",
+      "Sumedh Sudhir Beknalkar",
+      "James Reed",
+      "Andre P. Mazzoleni",
+      "Hosam K. Fathy",
       "Chris Vermillion"
     ],
     "year": 2022,
-    "date": "2022-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2022 American Control Conference, Atlanta, GA."
+    "date": "2022-10-13",
+    "type": "article",
+    "doi": "10.1115/1.4055978",
+    "url": "https://doi.org/10.1115/1.4055978",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "145",
+    "issue": "1",
+    "pages": ""
+  },
+  {
+    "id": "legacy-publications-J14",
+    "title": "A low-order wake interaction modeling framework for the performance of ocean current turbines under turbulent conditions",
+    "authors": [
+      "Peyman Razi",
+      "Praveen Ramaprabhu",
+      "Prashant Tarey",
+      "Mike Muglia",
+      "Christopher Vermillion"
+    ],
+    "year": 2022,
+    "date": "2022-10-11",
+    "type": "article",
+    "doi": "10.1016/j.renene.2022.10.001",
+    "url": "https://doi.org/10.1016/j.renene.2022.10.001",
+    "venue": "Renewable Energy",
+    "volume": "200",
+    "issue": null,
+    "pages": "1602–1617"
   },
   {
     "id": "legacy-publications-C13",
     "title": "Predictive Control of a Morphing Energy-Harvesting Kite",
     "authors": [
-      "Jacob Fine",
+      "Jacob B. Fine",
       "James Reed",
-      "Kartik Naik",
+      "Kartik Praful Naik",
       "Chris Vermillion"
     ],
     "year": 2022,
-    "date": "2022-01-01",
+    "date": "2022-08-23",
     "type": "conference-paper",
-    "details": "Proceedings of the 2022 IEEE Conference on Control Technology and Applications, Trieste, Italy."
+    "doi": "10.1109/ccta49430.2022.9966031",
+    "url": "https://doi.org/10.1109/ccta49430.2022.9966031",
+    "venue": "IEEE Conference on Control Technology and Applications (CCTA)",
+    "volume": null,
+    "issue": null,
+    "pages": "1246–1252"
   },
   {
-    "id": "legacy-publications-J20",
-    "title": "Generalized Empirical Regret Bounds for Control of Renewable Energy Systems in Spatiotemporally Varying Environments",
+    "id": "legacy-publications-J13",
+    "title": "An Analytic Solution to the Inverse Dynamics of an Energy Harvesting Tethered Kite",
     "authors": [
-      "Ben Haydon",
-      "Jack Cole",
-      "Laurel Dunn",
-      "Patrick Keyantuo",
-      "Tina Chow",
-      "Scott Moura",
+      "Debapriya Bhattacharjee",
+      "Miguel Alvarez Tiburcio",
+      "Daniel F. Opila",
+      "Christopher Vermillion",
+      "Hosam K. Fathy"
+    ],
+    "year": 2022,
+    "date": "2022-08-04",
+    "type": "article",
+    "doi": "10.1115/1.4055169",
+    "url": "https://doi.org/10.1115/1.4055169",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "144",
+    "issue": "11",
+    "pages": ""
+  },
+  {
+    "id": "legacy-publications-J8",
+    "title": "Co-Optimization of the Spooling and Cross-Current Trajectories of an Energy Harvesting Marine Hydrokinetic Kite",
+    "authors": [
+      "Debapriya Bhattacharjee",
+      "Miguel Alvarez Tiburcio",
+      "Daniel F. Opila",
+      "Christopher Vermillion",
+      "Hosam K. Fathy"
+    ],
+    "year": 2022,
+    "date": "2022-06-09",
+    "type": "article",
+    "doi": "10.1115/1.4062574",
+    "url": "https://doi.org/10.1115/1.4062574",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "145",
+    "issue": "7",
+    "pages": ""
+  },
+  {
+    "id": "legacy-publications-C15",
+    "title": "Sensor Fusion Observer Design and Experimental Validation for an Underwater Kite",
+    "authors": [
+      "Zak Leonard",
+      "Samuel Bryant",
+      "Kartik Praful Naik",
+      "Andrew Abney",
+      "Dillon Herbert",
+      "Hosam K. Fathy",
+      "Kenneth O. Granlund",
+      "Andre P. Mazzoleni",
+      "Matthew J. Bryant",
       "Chris Vermillion"
     ],
     "year": 2022,
-    "date": "2022-01-01",
+    "date": "2022-06-08",
+    "type": "conference-paper",
+    "doi": "10.23919/acc53348.2022.9867352",
+    "url": "https://doi.org/10.23919/acc53348.2022.9867352",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "3114–3119"
+  },
+  {
+    "id": "legacy-publications-C14",
+    "title": "Coverage-Maximizing Solar-Powered Autonomous Surface Vehicle Control for Persistent Gulf Stream Observation",
+    "authors": [
+      "Kavin Govindarajan",
+      "Ben Haydon",
+      "Kirti Deo Mishra",
+      "Chris Vermillion"
+    ],
+    "year": 2022,
+    "date": "2022-06-08",
+    "type": "conference-paper",
+    "doi": "10.23919/acc53348.2022.9867746",
+    "url": "https://doi.org/10.23919/acc53348.2022.9867746",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "3675–3681"
+  },
+  {
+    "id": "legacy-publications-J18",
+    "title": "A Fused Gaussian Process Modeling and Model Predictive Control Framework for Real-Time Path Adaptation of an Airborne Wind Energy System",
+    "authors": [
+      "Ayaz Siddiqui",
+      "John Borek",
+      "Chris Vermillion"
+    ],
+    "year": 2022,
+    "date": "2022-06-06",
     "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 144, Issue 4, 2022."
+    "doi": "10.1109/tcst.2022.3178038",
+    "url": "https://doi.org/10.1109/tcst.2022.3178038",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "31",
+    "issue": "1",
+    "pages": "475–482"
   },
   {
     "id": "legacy-publications-J15",
-    "title": "Flexible-Time Receding Horizon Iterative Learning Control with Application to Marine Hydrokinetic Energy Systems",
+    "title": "Flexible-Time Receding Horizon Iterative Learning Control With Application to Marine Hydrokinetic Energy Systems",
     "authors": [
       "Mitchell Cobb",
       "James Reed",
-      "Maxwell Wu",
-      "Kirti Mishra",
-      "Kira Barton",
+      "Maxwell J. Wu",
+      "Kirti Deo Mishra",
+      "Kira L. Barton",
       "Chris Vermillion"
     ],
     "year": 2022,
-    "date": "2022-01-01",
+    "date": "2022-04-22",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 30, Issue 6, 2022."
+    "doi": "10.1109/tcst.2022.3165734",
+    "url": "https://doi.org/10.1109/tcst.2022.3165734",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "30",
+    "issue": "6",
+    "pages": "2767–2774"
+  },
+  {
+    "id": "legacy-publications-J19",
+    "title": "Autonomous Closed-Loop Experimental Characterization and Dynamic Model Validation of a Scaled Underwater Kite",
+    "authors": [
+      "Andrew Abney",
+      "James Reed",
+      "Kartik Praful Naik",
+      "Samuel Bryant",
+      "Dillon Herbert",
+      "Zak Leonard",
+      "Ashwin Vadlamannati",
+      "Mariah Mook",
+      "Sumedh Sudhir Beknalkar",
+      "Miguel Alvarez",
+      "Kenneth O. Granlund",
+      "Matthew J. Bryant",
+      "Andre P. Mazzoleni",
+      "Hosam K. Fathy",
+      "Chris Vermillion"
+    ],
+    "year": 2022,
+    "date": "2022-03-19",
+    "type": "article",
+    "doi": "10.1115/1.4054141",
+    "url": "https://doi.org/10.1115/1.4054141",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "144",
+    "issue": "7",
+    "pages": ""
   },
   {
     "id": "legacy-publications-C11",
@@ -711,21 +947,12 @@
     "year": 2022,
     "date": "2022-01-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2022 Modeling, Estimation, and Control Conference, Jersey City, NJ."
-  },
-  {
-    "id": "legacy-publications-C14",
-    "title": "Coverage-Maximizing Solar-Powered Autonomous Surface Vehicle Control for Persistent Gulf Stream Observation",
-    "authors": [
-      "Kavin Govindarajan",
-      "Ben Haydon",
-      "Kirti Mishra",
-      "Chris Vermillion"
-    ],
-    "year": 2022,
-    "date": "2022-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2022 American Control Conference, Atlanta, GA."
+    "doi": "10.1016/j.ifacol.2022.11.176",
+    "url": "https://doi.org/10.1016/j.ifacol.2022.11.176",
+    "venue": "IFAC-PapersOnLine",
+    "volume": "55",
+    "issue": "37",
+    "pages": "151–157"
   },
   {
     "id": "legacy-publications-J17",
@@ -744,100 +971,144 @@
     "details": "Submitted to IEEE Transactions on Intelligent Transportation Systems, Vol. 23, Issue 10, 2022."
   },
   {
-    "id": "legacy-publications-C12",
-    "title": "Closed-Loop-Flight-Based Combined Geometric and Structural Wing Design Optimization Framework for a Marine Hydrokinetic Kite",
+    "id": "legacy-publications-C17",
+    "title": "Point-to-Point Repetitive Control with Optimal Tracking Time",
     "authors": [
-      "Sumedh Beknalkar",
-      "Kartik Naik",
+      "Maxwell J. Wu",
       "Chris Vermillion",
-      "Andre Mazzoleni"
+      "Kira L. Barton"
     ],
-    "year": 2022,
-    "date": "2022-01-01",
+    "year": 2021,
+    "date": "2021-12-14",
     "type": "conference-paper",
-    "details": "Proceedings of OCEANS 2022, Hampton Roads, VA."
+    "doi": "10.1109/cdc45484.2021.9683731",
+    "url": "https://doi.org/10.1109/cdc45484.2021.9683731",
+    "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+    "volume": "59",
+    "issue": null,
+    "pages": "5845–5850"
   },
   {
-    "id": "legacy-publications-J19",
-    "title": "Autonomous Closed-Loop Experimental Characterization and Dynamic Model Validation of a Scaled Underwater Kite",
+    "id": "legacy-publications-C16",
+    "title": "Library-Based Norm-Optimal Iterative Learning Control",
     "authors": [
-      "Andrew Abney",
       "James Reed",
-      "Kartik Naik",
-      "Sam Bryant",
-      "Dillon Herbert",
-      "Zak Leonard",
-      "Ashwin Vadlamannati",
-      "Mariah Mook",
-      "Sumedh Beknalkar",
-      "Miguel Alvarez",
-      "Kenneth Granlund",
-      "Matthew Bryant",
-      "Andre Mazzoleni",
-      "Hosam Fathy",
-      "Chris Vermillion"
-    ],
-    "year": 2022,
-    "date": "2022-01-01",
-    "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 144, Issue 7, 2022."
-  },
-  {
-    "id": "legacy-publications-J13",
-    "title": "An Analytic Solution to the Inverse Dynamics of an Energy-Harvesting Tethered Kite",
-    "authors": [
-      "Deba Bhattacharjee",
-      "Miguel Tiburcio",
-      "Daniel Opila",
+      "Maxwell J. Wu",
+      "Kira L. Barton",
       "Chris Vermillion",
-      "Hosam Fathy"
+      "Kirti Deo Mishra"
     ],
-    "year": 2022,
-    "date": "2022-01-01",
-    "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 144, Issue 11, 2022."
+    "year": 2021,
+    "date": "2021-12-14",
+    "type": "conference-paper",
+    "doi": "10.1109/cdc45484.2021.9682812",
+    "url": "https://doi.org/10.1109/cdc45484.2021.9682812",
+    "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+    "volume": null,
+    "issue": null,
+    "pages": "5851–5857"
   },
   {
-    "id": "legacy-publications-J14",
-    "title": "A low-order wake interaction modeling framework for the performance of ocean current turbines under turbulent conditions",
+    "id": "legacy-publications-C19",
+    "title": "Hierarchical Structures for Economic Repetitive Control",
     "authors": [
-      "Peyman Razi",
-      "Praveen Ramaprabhu",
-      "Prashant Tarey",
-      "Mike Muglia",
+      "Kirti Deo Mishra",
+      "James Reed",
+      "Maxwell J. Wu",
+      "Kira L. Barton",
       "Chris Vermillion"
     ],
-    "year": 2022,
-    "date": "2022-01-01",
+    "year": 2021,
+    "date": "2021-12-14",
+    "type": "conference-paper",
+    "doi": "10.1109/cdc45484.2021.9683000",
+    "url": "https://doi.org/10.1109/cdc45484.2021.9683000",
+    "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+    "volume": "30",
+    "issue": null,
+    "pages": "5838–5844"
+  },
+  {
+    "id": "legacy-publications-C18",
+    "title": "Dynamic Coverage Meets Regret: Unifying Two Control Performance Measures for Mobile Agents in Spatiotemporally Varying Environments",
+    "authors": [
+      "Ben Haydon",
+      "Kirti Deo Mishra",
+      "Patrick Keyantuo",
+      "Dimitra Panagou",
+      "F. K. Chow",
+      "Scott Jason Moura",
+      "Chris Vermillion"
+    ],
+    "year": 2021,
+    "date": "2021-12-14",
+    "type": "conference-paper",
+    "doi": "10.1109/cdc45484.2021.9682826",
+    "url": "https://doi.org/10.1109/cdc45484.2021.9682826",
+    "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+    "volume": null,
+    "issue": null,
+    "pages": "521–526"
+  },
+  {
+    "id": "legacy-publications-J25",
+    "title": "Hierarchical Control of Heavy-Duty Trucks Through Signalized Intersections With Non-Deterministic Signal Timing",
+    "authors": [
+      "John Borek",
+      "Ben Groelke",
+      "Christian Earnhardt",
+      "Chris Vermillion"
+    ],
+    "year": 2021,
+    "date": "2021-11-24",
     "type": "article",
-    "details": "Renewable Energy, Vol. 200, pp. 1602-1617, 2022."
+    "doi": "10.1109/tits.2021.3128068",
+    "url": "https://doi.org/10.1109/tits.2021.3128068",
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "volume": "23",
+    "issue": "8",
+    "pages": "13769–13781"
   },
   {
     "id": "legacy-publications-J16",
-    "title": "A Predictive Command Governor-Based Adaptive Cruise Controller with Collision Avoidance for Non-Cooporative Vehicle Following",
+    "title": "A Predictive Command Governor-Based Adaptive Cruise Controller With Collision Avoidance for Non-Connected Vehicle Following",
     "authors": [
       "Ben Groelke",
       "Christian Earnhardt",
       "John Borek",
       "Chris Vermillion"
     ],
-    "year": 2022,
-    "date": "2022-01-01",
+    "year": 2021,
+    "date": "2021-10-26",
     "type": "article",
-    "details": "IEEE Transactions on Intelligent Transportation Systems, Vol. 23, Issue 8, 2022."
+    "doi": "10.1109/tits.2021.3112113",
+    "url": "https://doi.org/10.1109/tits.2021.3112113",
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "volume": "23",
+    "issue": "8",
+    "pages": "12276–12286"
   },
   {
-    "id": "legacy-publications-J18",
-    "title": "A Fused Gaussian Process Modeling and Model Predictive Control Framework for Real-Time Path Adaptation of an Airborne Wind Energy System",
+    "id": "legacy-publications-J20",
+    "title": "Generalized Empirical Regret Bounds for Control of Renewable Energy Systems in Spatiotemporally Varying Environments",
     "authors": [
-      "Ayaz Siddiqui",
-      "John Borek",
+      "Ben Haydon",
+      "J. A. Cole",
+      "Laurel N. Dunn",
+      "Patrick Keyantuo",
+      "Fotini Katopodes Chow",
+      "Scott Jason Moura",
       "Chris Vermillion"
     ],
-    "year": 2022,
-    "date": "2022-01-01",
+    "year": 2021,
+    "date": "2021-09-10",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 31, Issue 1, pp. 475-482, 2022."
+    "doi": "10.1115/1.4052396",
+    "url": "https://doi.org/10.1115/1.4052396",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "144",
+    "issue": "4",
+    "pages": ""
   },
   {
     "id": "https://openalex.org/W4205574036",
@@ -880,6 +1151,126 @@
     "url": "https://doi.org/10.23919/ecc54610.2021.9655075"
   },
   {
+    "id": "legacy-publications-C21",
+    "title": "Optimal Cyclic Control of an Ocean Kite System in a Spatiotemporally Varying Flow Environment",
+    "authors": [
+      "James Reed",
+      "Joshua Daniels",
+      "Ayaz Siddiqui",
+      "Mitchell Cobb",
+      "Mike Muglia",
+      "Chris Vermillion"
+    ],
+    "year": 2021,
+    "date": "2021-05-25",
+    "type": "conference-paper",
+    "doi": "10.23919/acc50511.2021.9482928",
+    "url": "https://doi.org/10.23919/acc50511.2021.9482928",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "596–601"
+  },
+  {
+    "id": "legacy-publications-C22",
+    "title": "Fused Geometric, Structural, and Control Co-Design Framework for an Energy-Harvesting Ocean Kite",
+    "authors": [
+      "Kartik Praful Naik",
+      "Sumedh Sudhir Beknalkar",
+      "Andre P. Mazzoleni",
+      "Chris Vermillion"
+    ],
+    "year": 2021,
+    "date": "2021-05-25",
+    "type": "conference-paper",
+    "doi": "10.23919/acc50511.2021.9483434",
+    "url": "https://doi.org/10.23919/acc50511.2021.9483434",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "3525–3531"
+  },
+  {
+    "id": "legacy-publications-C23",
+    "title": "Determining the Region of Influence of a Signalized Traffic Intersection by Analysis of Heavy-duty Diesel Vehicle Fuel Consumption",
+    "authors": [
+      "Wushuang Bai",
+      "John Borek",
+      "Liming Gao",
+      "Chris Vermillion",
+      "Sean Brennan"
+    ],
+    "year": 2021,
+    "date": "2021-05-25",
+    "type": "conference-paper",
+    "doi": "10.23919/acc50511.2021.9482959",
+    "url": "https://doi.org/10.23919/acc50511.2021.9482959",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "1867–1874"
+  },
+  {
+    "id": "legacy-publications-C20",
+    "title": "A Gaussian Process-Based Receding Horizon Adaptive Control Strategy for Energy-Efficient Exploration of Spatiotemporally Varying Environments, with Application to Airborne Wind Energy Systems",
+    "authors": [
+      "Ayaz Siddiqui",
+      "Ben Haydon",
+      "Chris Vermillion"
+    ],
+    "year": 2021,
+    "date": "2021-05-25",
+    "type": "conference-paper",
+    "doi": "10.23919/acc50511.2021.9482867",
+    "url": "https://doi.org/10.23919/acc50511.2021.9482867",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "582–588"
+  },
+  {
+    "id": "legacy-publications-J23",
+    "title": "Hierarchical Model Predictive Control Approaches for Strategic Platoon Engagement of Heavy-Duty Trucks",
+    "authors": [
+      "Christian Earnhardt",
+      "Ben Groelke",
+      "John Borek",
+      "Chris Vermillion"
+    ],
+    "year": 2021,
+    "date": "2021-05-12",
+    "type": "article",
+    "doi": "10.1109/tits.2021.3076963",
+    "url": "https://doi.org/10.1109/tits.2021.3076963",
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "volume": "23",
+    "issue": "7",
+    "pages": "8234–8246"
+  },
+  {
+    "id": "legacy-publications-J21",
+    "title": "Iterative Learning-Based Path Optimization With Application to Marine Hydrokinetic Energy Systems",
+    "authors": [
+      "Mitchell Cobb",
+      "James Reed",
+      "Joshua Daniels",
+      "Ayaz Siddiqui",
+      "Maxwell J. Wu",
+      "Hosam K. Fathy",
+      "Kira L. Barton",
+      "Chris Vermillion"
+    ],
+    "year": 2021,
+    "date": "2021-04-21",
+    "type": "article",
+    "doi": "10.1109/tcst.2021.3070526",
+    "url": "https://doi.org/10.1109/tcst.2021.3070526",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "30",
+    "issue": "2",
+    "pages": "639–653"
+  },
+  {
     "id": "https://openalex.org/W3119565635",
     "doi": "10.4271/2021-01-0432",
     "title": "In-Vehicle Validation of Heavy-Duty Vehicle Fuel Savings via a Hierarchical Predictive Online Controller",
@@ -914,219 +1305,71 @@
     "url": "https://doi.org/10.4271/2021-01-0432"
   },
   {
-    "id": "legacy-publications-J28",
-    "title": "Recursive Gaussian Process-based Adaptive Control, with Application to a Lighter-Than-Air Wind Energy System",
+    "id": "legacy-publications-J26",
+    "title": "Design and Performance Analysis of a Cascaded Model Predictive Controller and Command Governor for Fuel-Efficient Control of Heavy-Duty Trucks",
     "authors": [
-      "Joseph Deese",
-      "Chris Vermillion"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 29, Issue 4, pp. 1823-1830, 2021."
-  },
-  {
-    "id": "legacy-publications-C17",
-    "title": "Point-to-Point Repetitive Control with Optimal Tracking Time",
-    "authors": [
-      "Max Wu",
-      "Chris Vermillion",
-      "Kira Barton"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2021 IEEE Conference on Decision and Control, virtual."
-  },
-  {
-    "id": "legacy-publications-C21",
-    "title": "Optimal Cyclic Control of an Ocean Kite System in a Spatiotemporally Varying Flow Environment",
-    "authors": [
-      "James Reed",
-      "Joshua Daniels",
-      "Ayaz Siddiqui",
-      "Mitchell Cobb",
-      "Mike Muglia",
-      "Chris Vermillion"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2021 American Control Conference, virtual."
-  },
-  {
-    "id": "legacy-publications-C16",
-    "title": "Library-Based Norm-Optimal Iterative Learning Control",
-    "authors": [
-      "James Reed",
-      "Kirti Mishra",
-      "Max Wu",
-      "Kira Barton",
-      "Chris Vermillion"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2021 IEEE Conference on Decision and Control, virtual."
-  },
-  {
-    "id": "legacy-publications-J21",
-    "title": "Iterative Learning Control-Based Path Optimization with Application to Marine Hydrokinetic Energy Systems",
-    "authors": [
-      "Mitchell Cobb",
-      "James Reed",
-      "Joshua Daniels",
-      "Ayaz Siddiqui",
-      "Max Wu",
-      "Hosam Fathy",
-      "Kira Barton",
-      "Chris Vermillion"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 30, Issue 2, 2021."
-  },
-  {
-    "id": "legacy-publications-C19",
-    "title": "Hierarchical Structures for Economic Repetitive Control",
-    "authors": [
-      "Kirti Mishra",
-      "James Reed",
-      "Maxwell Wu",
-      "Kira Barton",
-      "Chris Vermillion"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2021 IEEE Conference on Decision and Control, virtual."
-  },
-  {
-    "id": "legacy-publications-J23",
-    "title": "Hierarchical Model Predictive Control Approaches for Strategic Platoon Engagement of Heavy-Duty Trucks",
-    "authors": [
-      "Christian Earnhardt",
       "Ben Groelke",
       "John Borek",
-      "Chris Vermillion"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "article",
-    "details": "IEEE Transactions on Intelligent Transportation Systems, Vol. 23, Issue 7, 2021."
-  },
-  {
-    "id": "legacy-publications-J25",
-    "title": "Hierarchical Control of Heavy-Duty Trucks Through Signalized Intersections with Non-Deterministic Signal Timing",
-    "authors": [
-      "John Borek",
-      "Ben Goelke",
       "Christian Earnhardt",
       "Chris Vermillion"
     ],
     "year": 2021,
-    "date": "2021-01-01",
+    "date": "2021-01-13",
     "type": "article",
-    "details": "Accepted to IEEE Transactions on Intelligent Transportation Systems, Vol. 23, Issue 8, 2021."
-  },
-  {
-    "id": "legacy-publications-J24",
-    "title": "Gaussian Process-Driven, Nested Experimental Co-Design: Theoretical Framework and Application to an Airborne Wind Energy System",
-    "authors": [
-      "Joseph Deese",
-      "Peter Tkacik",
-      "Chris Vermillion"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 143, Issue 5, 2021."
-  },
-  {
-    "id": "legacy-publications-C22",
-    "title": "Fused Geometric, Structural, and Control Co-Design Framework for an Energy-Harvesting Ocean Kite",
-    "authors": [
-      "Kartik Naik",
-      "Sumedh Beknalkar",
-      "Andre Mazzoleni",
-      "Chris Vermillion"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2021 American Control Conference, virtual."
+    "doi": "10.1115/1.4049544",
+    "url": "https://doi.org/10.1115/1.4049544",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "143",
+    "issue": "6",
+    "pages": ""
   },
   {
     "id": "legacy-publications-J22",
-    "title": "Electricity in the Air: Insights From Two Decades of Advanced Control Research and Experimental Flight Testing of Airborne Wind Energy Systems",
+    "title": "Electricity in the air: Insights from two decades of advanced control research and experimental flight testing of airborne wind energy systems",
     "authors": [
       "Chris Vermillion",
       "Mitchell Cobb",
       "Lorenzo Fagiano",
       "Rachel Leuthold",
       "Moritz Diehl",
-      "Roy Smith",
-      "Tony Wood",
+      "Roy S. Smith",
+      "Tony A. Wood",
       "Sebastian Rapp",
       "Roland Schmehl",
-      "David Olinger",
-      "Michael Demetriou"
+      "David J. Olinger",
+      "Michael A. Demetriou"
     ],
     "year": 2021,
     "date": "2021-01-01",
     "type": "article",
-    "details": "Annual Reviews in Control, Vol. 52, pp. 330-357, 2021."
+    "doi": "10.1016/j.arcontrol.2021.03.002",
+    "url": "https://doi.org/10.1016/j.arcontrol.2021.03.002",
+    "venue": "Annual Reviews in Control",
+    "volume": "52",
+    "issue": null,
+    "pages": "330–357"
   },
   {
-    "id": "legacy-publications-C18",
-    "title": "Dynamic Coverage Meets Regret: Unifying Two Control Performance Measures for Mobile Agents in Spatiotemporally Varying Environments",
+    "id": "legacy-publications-J24",
+    "title": "Gaussian Process-Driven, Nested Experimental Co-Design: Theoretical Framework and Application to an Airborne Wind Energy System",
     "authors": [
-      "Ben Haydon",
-      "Kirti Mishra",
-      "Patrick Keyantuo",
-      "Dimitra Panagou",
-      "Tina Chow",
-      "Scott Moura",
+      "Joe Deese",
+      "Peter Thomas Tkacik",
       "Chris Vermillion"
     ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2021 IEEE Conference on Decision and Control, virtual."
-  },
-  {
-    "id": "legacy-publications-C23",
-    "title": "Determining the Region of Influence of a Signalized Traffic Intersection by Analysis of Heavy-Duty Diesel Vehicle Fuel Consumption",
-    "authors": [
-      "Wushang Bai",
-      "John Borek",
-      "Liming Gao",
-      "Chris Vermillion",
-      "Sean Brennan"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2021 American Control Conference, virtual."
-  },
-  {
-    "id": "legacy-publications-J26",
-    "title": "Design and Performance Analysis of a Cascaded Model Predictive Controller and Reference Governor for Fuel-Efficient Control of Heavy-Duty Trucks",
-    "authors": [
-      "Ben Groelke",
-      "John Borek",
-      "Christian Earnhardt",
-      "Chris Vermillion"
-    ],
-    "year": 2021,
-    "date": "2021-01-01",
+    "year": 2020,
+    "date": "2020-11-06",
     "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 143, Issue 6, 2021."
+    "doi": "10.1115/1.4049011",
+    "url": "https://doi.org/10.1115/1.4049011",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "143",
+    "issue": "5",
+    "pages": ""
   },
   {
     "id": "legacy-publications-J27",
-    "title": "A Multi-Rate, Multi-Scale Economic Model Predictive Control Approach for Velocity Trajectory Optimization of a Heavy-Duty Truck",
+    "title": "A Multirate, Multiscale Economic Model Predictive Control Approach for Velocity Trajectory Optimization of a Heavy Duty Truck",
     "authors": [
       "Christian Earnhardt",
       "Ben Groelke",
@@ -1134,23 +1377,143 @@
       "Mohammad Naghnaeian",
       "Chris Vermillion"
     ],
-    "year": 2021,
-    "date": "2021-01-01",
+    "year": 2020,
+    "date": "2020-10-03",
     "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 143, Issue 3, 2021."
+    "doi": "10.1115/1.4048658",
+    "url": "https://doi.org/10.1115/1.4048658",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "143",
+    "issue": "3",
+    "pages": ""
   },
   {
-    "id": "legacy-publications-C20",
-    "title": "A Gaussian Process-Based Receding Horizon Adaptive Control Strategy for Energy-Efficient Exploration of Spatiotemporally Varying Environments",
+    "id": "legacy-publications-J28",
+    "title": "Recursive Gaussian Process-Based Adaptive Control, With Application to a Lighter-Than-Air Wind Energy System",
+    "authors": [
+      "Joe Deese",
+      "Chris Vermillion"
+    ],
+    "year": 2020,
+    "date": "2020-08-18",
+    "type": "article",
+    "doi": "10.1109/tcst.2020.3014159",
+    "url": "https://doi.org/10.1109/tcst.2020.3014159",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "29",
+    "issue": "4",
+    "pages": "1823–1830"
+  },
+  {
+    "id": "legacy-publications-C24",
+    "title": "Real-Time Experimental Optimization of Closed-Loop Crosswind Flight of Airborne Wind Energy Systems via Recursive Gaussian Process-based Adaptive Control",
+    "authors": [
+      "Joe Deese",
+      "Chris Vermillion"
+    ],
+    "year": 2020,
+    "date": "2020-08-01",
+    "type": "conference-paper",
+    "doi": "10.1109/ccta41146.2020.9206305",
+    "url": "https://doi.org/10.1109/ccta41146.2020.9206305",
+    "venue": "IEEE Conference on Control Technology and Applications (CCTA)",
+    "volume": "2",
+    "issue": null,
+    "pages": "516–521"
+  },
+  {
+    "id": "legacy-publications-J29",
+    "title": "Lab-Scale, Closed-Loop Experimental Characterization, Model Refinement, and Validation of a Hydrokinetic Energy-Harvesting Ocean Kite",
     "authors": [
       "Ayaz Siddiqui",
+      "Kartik Praful Naik",
+      "Mitchell Cobb",
+      "Kenneth O. Granlund",
+      "Chris Vermillion"
+    ],
+    "year": 2020,
+    "date": "2020-07-20",
+    "type": "article",
+    "doi": "10.1115/1.4047825",
+    "url": "https://doi.org/10.1115/1.4047825",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "142",
+    "issue": "11",
+    "pages": ""
+  },
+  {
+    "id": "legacy-publications-C30",
+    "title": "Waypoint Optimization Using Bayesian Optimization: A Case Study in Airborne Wind Energy Systems",
+    "authors": [
+      "Ali Baheri",
+      "Chris Vermillion"
+    ],
+    "year": 2020,
+    "date": "2020-07-01",
+    "type": "conference-paper",
+    "doi": "10.23919/acc45564.2020.9147518",
+    "url": "https://doi.org/10.23919/acc45564.2020.9147518",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "5102–5107"
+  },
+  {
+    "id": "legacy-publications-C27",
+    "title": "Serious Sailing: Time-Optimal Control of Sailing Drones in Stochastic, Spatiotemporally Varying Wind Fields",
+    "authors": [
+      "Blake Shepherd",
       "Ben Haydon",
       "Chris Vermillion"
     ],
-    "year": 2021,
-    "date": "2021-01-01",
+    "year": 2020,
+    "date": "2020-07-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2021 American Control Conference, virtual."
+    "doi": "10.23919/acc45564.2020.9147909",
+    "url": "https://doi.org/10.23919/acc45564.2020.9147909",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "5125–5130"
+  },
+  {
+    "id": "legacy-publications-C29",
+    "title": "Optimal Exploration and Charging for an Autonomous Underwater Vehicle with Energy-Harvesting Kite",
+    "authors": [
+      "James Reed",
+      "Joshua Daniels",
+      "Ayaz Siddiqui",
+      "Mitchell Cobb",
+      "Chris Vermillion"
+    ],
+    "year": 2020,
+    "date": "2020-07-01",
+    "type": "conference-paper",
+    "doi": "10.23919/acc45564.2020.9147746",
+    "url": "https://doi.org/10.23919/acc45564.2020.9147746",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "4134–4139"
+  },
+  {
+    "id": "legacy-publications-C28",
+    "title": "A Flexible-Time Iterative Learning Control Framework for Linear, Time-Based Performance Objectives",
+    "authors": [
+      "Maxwell J. Wu",
+      "Mitchell Cobb",
+      "Chris Vermillion",
+      "Kira L. Barton"
+    ],
+    "year": 2020,
+    "date": "2020-07-01",
+    "type": "conference-paper",
+    "doi": "10.23919/acc45564.2020.9147962",
+    "url": "https://doi.org/10.23919/acc45564.2020.9147962",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "4792–4797"
   },
   {
     "id": "https://openalex.org/W3001015771",
@@ -1186,60 +1549,8 @@
     "url": "https://doi.org/10.4271/2020-01-0592"
   },
   {
-    "id": "legacy-publications-C30",
-    "title": "Waypoint Optimization Using Bayesian Optimization: A Case Study in Airborne Wind Energy Systems",
-    "authors": [
-      "Ali Baheri",
-      "Chris Vermillion"
-    ],
-    "year": 2020,
-    "date": "2020-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2020 American Control Conference, Denver, CO."
-  },
-  {
-    "id": "legacy-publications-C27",
-    "title": "Serious Sailing: Time-Optimal Control of Sailing Drones in Stochastic, Spatiotemporally Varying Wind Fields",
-    "authors": [
-      "Blake Shepherd",
-      "Ben Haydon",
-      "Chris Vermillion"
-    ],
-    "year": 2020,
-    "date": "2020-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2020 American Control Conference, Denver, CO."
-  },
-  {
-    "id": "legacy-publications-C24",
-    "title": "Real-Time Experimental Optimization of Closed-Loop Crosswind Flight of Airborne Wind Energy Systems via Recursive Gaussian Process-based Adaptive Control",
-    "authors": [
-      "Joseph Deese",
-      "Chris Vermillion"
-    ],
-    "year": 2020,
-    "date": "2020-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2020 IEEE Conference on Control Technology and Applications, Montreal, Canada."
-  },
-  {
-    "id": "legacy-publications-C29",
-    "title": "Optimal Exploration and Charging for an Autonomous Underwater Vehicle with Energy-Harvesting Kite",
-    "authors": [
-      "James Reed",
-      "Josh Daniels",
-      "Ayaz Siddiqui",
-      "Mitchell Cobb",
-      "Chris Vermillion"
-    ],
-    "year": 2020,
-    "date": "2020-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2020 American Control Conference, Denver, CO."
-  },
-  {
     "id": "legacy-publications-C26",
-    "title": "Optimal Cyclic Spooling Control of Kite-Based Energy Systems",
+    "title": "Optimal Cyclic Spooling Control for Kite-Based Energy Systems",
     "authors": [
       "Joshua Daniels",
       "James Reed",
@@ -1250,36 +1561,12 @@
     "year": 2020,
     "date": "2020-01-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2020 IFAC World Congress, Berlin, Germany."
-  },
-  {
-    "id": "legacy-publications-J29",
-    "title": "Lab-Scale, Closed-Loop Experimental Characterization, Model Refinement, and Validation of a Hydrokinetic Energy-Harvesting Ocean Kite",
-    "authors": [
-      "Ayaz Siddiqui",
-      "Kartik Naik",
-      "Mitchell Cobb",
-      "Kenneth Granlund",
-      "Chris Vermillion"
-    ],
-    "year": 2020,
-    "date": "2020-01-01",
-    "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 142, Issue 11, 2020."
-  },
-  {
-    "id": "legacy-publications-J31",
-    "title": "Iterative Learning-Based Path Optimization for Repetitive Path Planning, with Application to 3D Crosswind Flight of Airborne Wind Energy Systems",
-    "authors": [
-      "Mitchell Cobb",
-      "Kira Barton",
-      "Hosam Fathy",
-      "Chris Vermillion"
-    ],
-    "year": 2020,
-    "date": "2020-01-01",
-    "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 28, Issue 4, pp. 1447-1459, 2020."
+    "doi": "10.1016/j.ifacol.2020.12.1883",
+    "url": "https://doi.org/10.1016/j.ifacol.2020.12.1883",
+    "venue": "IFAC-PapersOnLine",
+    "volume": "53",
+    "issue": "2",
+    "pages": "12719–12725"
   },
   {
     "id": "legacy-publications-C25",
@@ -1289,13 +1576,129 @@
       "Mitchell Cobb",
       "Joshua Daniels",
       "Ayaz Siddiqui",
-      "Michael Muglia",
+      "Mike Muglia",
       "Chris Vermillion"
     ],
     "year": 2020,
     "date": "2020-01-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2020 IFAC World Congress, Berlin, Germany."
+    "doi": "10.1016/j.ifacol.2020.12.1887",
+    "url": "https://doi.org/10.1016/j.ifacol.2020.12.1887",
+    "venue": "IFAC-PapersOnLine",
+    "volume": "53",
+    "issue": "2",
+    "pages": "12726–12732"
+  },
+  {
+    "id": "legacy-publications-C31",
+    "title": "Flexible-Time Economic Iterative Learning Control: A Case Study in Airborne Wind Energy",
+    "authors": [
+      "Mitchell Cobb",
+      "Maxwell J. Wu",
+      "Kira L. Barton",
+      "Chris Vermillion"
+    ],
+    "year": 2019,
+    "date": "2019-12-01",
+    "type": "conference-paper",
+    "doi": "10.1109/cdc40024.2019.9029557",
+    "url": "https://doi.org/10.1109/cdc40024.2019.9029557",
+    "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+    "volume": "pp",
+    "issue": null,
+    "pages": "5580–5586"
+  },
+  {
+    "id": "legacy-publications-J32",
+    "title": "Reference governors for chance-constrained systems",
+    "authors": [
+      "Uros V. Kalabic",
+      "Nan I. Li",
+      "Christopher Vermillion",
+      "Ilya V. Kolmanovsky"
+    ],
+    "year": 2019,
+    "date": "2019-08-02",
+    "type": "article",
+    "doi": "10.1016/j.automatica.2019.108500",
+    "url": "https://doi.org/10.1016/j.automatica.2019.108500",
+    "venue": "Automatica",
+    "volume": "109",
+    "issue": null,
+    "pages": "108500"
+  },
+  {
+    "id": "legacy-publications-C36",
+    "title": "Recursive Gaussian Process-based Adaptive Control: Theoretical Framework and Application to an Airborne Wind Energy System",
+    "authors": [
+      "Joe Deese",
+      "Chris Vermillion"
+    ],
+    "year": 2019,
+    "date": "2019-08-01",
+    "type": "conference-paper",
+    "doi": "10.1109/ccta.2019.8920712",
+    "url": "https://doi.org/10.1109/ccta.2019.8920712",
+    "venue": "IEEE Conference on Control Technology and Applications (CCTA)",
+    "volume": null,
+    "issue": null,
+    "pages": "130–135"
+  },
+  {
+    "id": "legacy-publications-C37",
+    "title": "Centralized Position optimization of Multiple Agents in Spatiotemporally-Varying Environment: a Case Study with Relocatable Energy-Harvesting Autonomous Underwater Vehicles in the Gulf Stream",
+    "authors": [
+      "Shamir Bin-Karim",
+      "Mike Muglia",
+      "Christopher Vermillion"
+    ],
+    "year": 2019,
+    "date": "2019-08-01",
+    "type": "conference-paper",
+    "doi": "10.1109/ccta.2019.8920645",
+    "url": "https://doi.org/10.1109/ccta.2019.8920645",
+    "venue": "IEEE Conference on Control Technology and Applications (CCTA)",
+    "volume": "47",
+    "issue": null,
+    "pages": "264–269"
+  },
+  {
+    "id": "legacy-publications-C38",
+    "title": "Optimal Control of Heavy-duty Trucks in Urban Environments Through Fused Model Predictive Control and Adaptive Cruise Control",
+    "authors": [
+      "John Borek",
+      "Ben Groelke",
+      "Christian Earnhardt",
+      "Chris Vermillion"
+    ],
+    "year": 2019,
+    "date": "2019-07-01",
+    "type": "conference-paper",
+    "doi": "10.23919/acc.2019.8814703",
+    "url": "https://doi.org/10.23919/acc.2019.8814703",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": ""
+  },
+  {
+    "id": "legacy-publications-C39",
+    "title": "An Iterative Learning Approach for Online Flight Path Optimization for Tethered Energy Systems Undergoing Cyclic Spooling Motion",
+    "authors": [
+      "Mitchell Cobb",
+      "Kira L. Barton",
+      "Hosam K. Fathy",
+      "Chris Vermillion"
+    ],
+    "year": 2019,
+    "date": "2019-07-01",
+    "type": "conference-paper",
+    "doi": "10.23919/acc.2019.8814773",
+    "url": "https://doi.org/10.23919/acc.2019.8814773",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "2164–2170"
   },
   {
     "id": "legacy-publications-J30",
@@ -1306,64 +1709,34 @@
       "Christian Earnhardt",
       "Chris Vermillion"
     ],
-    "year": 2020,
-    "date": "2020-01-01",
+    "year": 2019,
+    "date": "2019-06-17",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 28, Issue 5, pp. 1652-1664, 2020."
+    "doi": "10.1109/tcst.2019.2918472",
+    "url": "https://doi.org/10.1109/tcst.2019.2918472",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "28",
+    "issue": "5",
+    "pages": "1652–1664"
   },
   {
-    "id": "legacy-publications-C28",
-    "title": "A Flexible-Time Iterative Learning Control Framework for Linear, Time-Based Performance Objectives",
+    "id": "legacy-publications-J31",
+    "title": "Iterative Learning-Based Path Optimization for Repetitive Path Planning, With Application to 3-D Crosswind Flight of Airborne Wind Energy Systems",
     "authors": [
-      "Maxwell Wu",
       "Mitchell Cobb",
-      "Chris Vermillion",
-      "Kira Barton"
-    ],
-    "year": 2020,
-    "date": "2020-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2020 American Control Conference, Denver, CO."
-  },
-  {
-    "id": "legacy-publications-J35",
-    "title": "Spatiotemporal Optimization Through Gaussian Process Based Model Predictive Control: Case Study in Airborne Wind Energy",
-    "authors": [
-      "Shamir Bin-Karim",
-      "Alireza Bafandeh",
-      "Ali Baheri",
+      "Kira L. Barton",
+      "Hosam K. Fathy",
       "Chris Vermillion"
     ],
     "year": 2019,
-    "date": "2019-01-01",
+    "date": "2019-05-27",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 27, Issue 2, pp. 798-805, 2019."
-  },
-  {
-    "id": "legacy-publications-J32",
-    "title": "Reference Governors for Chance-Constrained Systems",
-    "authors": [
-      "Uros Kalabic",
-      "Nan Li",
-      "Chris Vermillion",
-      "Ilya Kolmanovsky"
-    ],
-    "year": 2019,
-    "date": "2019-01-01",
-    "type": "article",
-    "details": "Automatica, Vol. 109, 2019."
-  },
-  {
-    "id": "legacy-publications-C36",
-    "title": "Recursive Gaussian Process-Based Adaptive Control: Theoretical Framework and Application to Airborne Wind Energy Systems",
-    "authors": [
-      "Joe Deese",
-      "Chris Vermillion"
-    ],
-    "year": 2019,
-    "date": "2019-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2019 IEEE Conference on Control Technology and Applications, Hong Kong, China."
+    "doi": "10.1109/tcst.2019.2912345",
+    "url": "https://doi.org/10.1109/tcst.2019.2912345",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "28",
+    "issue": "4",
+    "pages": "1447–1459"
   },
   {
     "id": "legacy-publications-C40",
@@ -1423,20 +1796,6 @@
     "details": "Proceedings of the 2019 ASME Dynamic Systems and Control Conference, Park City, UT."
   },
   {
-    "id": "legacy-publications-C31",
-    "title": "Flexible-Time Economic Iterative Learning Control: A Case Study in Airborne Wind Energy",
-    "authors": [
-      "Mitchell Cobb",
-      "Max Wu",
-      "Kira Barton",
-      "Chris Vermillion"
-    ],
-    "year": 2019,
-    "date": "2019-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2019 IEEE Conference on Decision and Control, Nice, France."
-  },
-  {
     "id": "legacy-publications-C34",
     "title": "Empirical Regret Bounds for Control in Spatiotemporally Varying Environments: A Case Study in Airborne Wind Energy",
     "authors": [
@@ -1466,33 +1825,6 @@
     "details": "ASME Journal of Dynamics, Measurement, and Control, Vol. 141, Issue 9, 2019."
   },
   {
-    "id": "legacy-publications-C38",
-    "title": "Economic Optimal Control of Heavy-Duty Trucks in Urban Environments through Fused Model Predictive Control and Adaptive Cruise Control",
-    "authors": [
-      "John Borek",
-      "Ben Groelke",
-      "Christian Earnhardt",
-      "Chris Vermillion"
-    ],
-    "year": 2019,
-    "date": "2019-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2019 American Control Conference, Philadephia, PA."
-  },
-  {
-    "id": "legacy-publications-C37",
-    "title": "Centralized Position Optimization of Multiple Agents in Spatiotemporally-Varying Environments: A Case Study with Relocatable Energy-Harvesting Autonomous Underwater Vehicles in the Gulf Stream",
-    "authors": [
-      "Shamir Bin-Karim",
-      "Michael Muglia",
-      "Chris Vermillion"
-    ],
-    "year": 2019,
-    "date": "2019-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2019 IEEE Conference on Control Technology and Applications, Hong Kong, China."
-  },
-  {
     "id": "legacy-publications-C33",
     "title": "Analysis of a Novel Command Governor-Based Adaptive Cruise Controller for Non-Cooperative Vehicle Following",
     "authors": [
@@ -1507,81 +1839,132 @@
     "details": "Proceedings of the 2019 ASME Dynamic Systems and Control Conference, Park City, UT."
   },
   {
-    "id": "legacy-publications-C39",
-    "title": "An Iterative Learning Approach for Online Flight Path Optimization for Tethered Energy Systems Undergoing Cyclic Spooling Motion",
+    "id": "legacy-publications-J36",
+    "title": "Convergence Analysis and Experimental Validation of a Fused Numerical/Experimental Active System Optimization Framework",
     "authors": [
-      "Mitchell Cobb",
-      "Kira Barton",
-      "Hosam Fathy",
-      "Chris Vermillion"
-    ],
-    "year": 2019,
-    "date": "2019-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2019 American Control Conference, Philadelphia, PA."
-  },
-  {
-    "id": "legacy-publications-C47",
-    "title": "Optimal Control of Integrated Airborne Wind-Battery-Generator Systems with Globalized Lyapunov-based Switched Extremum Seeking",
-    "authors": [
-      "Alireza Bafandeh",
-      "Chris Vermillion"
+      "Nihar Deodhar",
+      "Christopher Vermillion"
     ],
     "year": 2018,
-    "date": "2018-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2018 European Control Conference, Limassol, Cyprus."
-  },
-  {
-    "id": "legacy-publications-J41",
-    "title": "Online Energy Maximization of an Airborne Wind Energy Generator in Periodic Flight",
-    "authors": [
-      "Michelle Kehs",
-      "Chris Vermillion",
-      "Hosam Fathy"
-    ],
-    "year": 2018,
-    "date": "2018-01-01",
+    "date": "2018-11-19",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 26, Issue 2, pp. 393-403, 2018."
+    "doi": "10.1115/1.4042032",
+    "url": "https://doi.org/10.1115/1.4042032",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "141",
+    "issue": "4",
+    "pages": ""
   },
   {
     "id": "legacy-publications-J37",
-    "title": "Nested Plant/Controller Co-Design Using G-Optimal Design and Continuous Time Adaptation Laws: Theoretical Framework and Application to an Airborne Wind Energy System",
+    "title": "Nested Plant/Controller Codesign Using G-Optimal Design and Continuous Time Adaptation Laws: Theoretical Framework and Application to an Airborne Wind Energy System",
     "authors": [
       "Joe Deese",
       "Chris Vermillion"
     ],
     "year": 2018,
-    "date": "2018-01-01",
+    "date": "2018-07-20",
     "type": "article",
-    "details": "ASME Journal on Dynamic Systems, Measurement, and Control, Vol. 140, Issue 12, 2018."
+    "doi": "10.1115/1.4040759",
+    "url": "https://doi.org/10.1115/1.4040759",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "140",
+    "issue": "12",
+    "pages": ""
   },
   {
-    "id": "legacy-publications-J40",
-    "title": "Modeling, Control Design, and Combined Plant/Controller Optimization for an Energy-Harvesting Tethered Wing",
+    "id": "legacy-publications-C47",
+    "title": "Optimal Altitude Control of an Integrated Airborne Wind Energy System with Globalized Lyapunov-based Switched Extremum Seeking",
     "authors": [
-      "Parvin NikpoorParizi",
-      "Nihar Deodhar",
+      "Alireza Bafandeh",
       "Chris Vermillion"
     ],
     "year": 2018,
-    "date": "2018-01-01",
-    "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 26, Issue 4, 2018."
+    "date": "2018-06-01",
+    "type": "conference-paper",
+    "doi": "10.23919/ecc.2018.8550106",
+    "url": "https://doi.org/10.23919/ecc.2018.8550106",
+    "venue": "European Control Conference (ECC)",
+    "volume": null,
+    "issue": null,
+    "pages": "2089–2094"
+  },
+  {
+    "id": "legacy-publications-C45",
+    "title": "Control of a Relocatable Energy-Harvesting Autonomous Underwater Vehicle in a Spatiotemporally-Varying Gulf Stream Resource",
+    "authors": [
+      "Shamir Bin-Karim",
+      "Mike Muglia",
+      "Andre P. Mazzoleni",
+      "Christopher Vermillion"
+    ],
+    "year": 2018,
+    "date": "2018-06-01",
+    "type": "conference-paper",
+    "doi": "10.23919/acc.2018.8431318",
+    "url": "https://doi.org/10.23919/acc.2018.8431318",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "2575–2580"
+  },
+  {
+    "id": "legacy-publications-C46",
+    "title": "A Comparative Assessment of Economic Model Predictive Control Strategies for Fuel Economy Optimization of Heavy-Duty Trucks",
+    "authors": [
+      "Ben Groelke",
+      "John Borek",
+      "Christian Earnhardt",
+      "Jian Li",
+      "Stephen M. Geyer",
+      "Chris Vermillion"
+    ],
+    "year": 2018,
+    "date": "2018-06-01",
+    "type": "conference-paper",
+    "doi": "10.23919/acc.2018.8431050",
+    "url": "https://doi.org/10.23919/acc.2018.8431050",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "834–839"
   },
   {
     "id": "legacy-publications-J38",
-    "title": "Iterative 3D Layout Optimization and Parametric Trade Study for a Reconfigurable Ocean Current Turbine Array Using Bayesian Optimization",
+    "title": "Iterative 3D layout optimization and parametric trade study for a reconfigurable ocean current turbine array using Bayesian Optimization",
     "authors": [
       "Ali Baheri",
       "Praveen Ramaprabhu",
-      "Chris Vermillion"
+      "Christopher Vermillion"
     ],
     "year": 2018,
-    "date": "2018-01-01",
+    "date": "2018-05-16",
     "type": "article",
-    "details": "Renewable Energy, Vol. 127, pp. 1052-1063, 2018."
+    "doi": "10.1016/j.renene.2018.05.040",
+    "url": "https://doi.org/10.1016/j.renene.2018.05.040",
+    "venue": "Renewable Energy",
+    "volume": "127",
+    "issue": null,
+    "pages": "1052–1063"
+  },
+  {
+    "id": "legacy-publications-J39",
+    "title": "A comparative assessment of hierarchical control structures for spatiotemporally-varying systems, with application to airborne wind energy",
+    "authors": [
+      "Alireza Bafandeh",
+      "Shamir Bin-Karim",
+      "Ali Baheri",
+      "Christopher Vermillion"
+    ],
+    "year": 2018,
+    "date": "2018-03-23",
+    "type": "article",
+    "doi": "10.1016/j.conengprac.2018.02.008",
+    "url": "https://doi.org/10.1016/j.conengprac.2018.02.008",
+    "venue": "Control Engineering Practice",
+    "volume": "74",
+    "issue": null,
+    "pages": "71–83"
   },
   {
     "id": "legacy-publications-C44",
@@ -1626,62 +2009,6 @@
     "details": "Proceedings of the 2018 ASME Design Automation Conference (Part of IDETC 2018), Quebec, QC, Canada."
   },
   {
-    "id": "legacy-publications-J36",
-    "title": "Convergence Analysis and Experimental Validation of a Fused Numerical/Experimental Active System Optimization Framework",
-    "authors": [
-      "Nihar Deodhar",
-      "Chris Vermillion"
-    ],
-    "year": 2018,
-    "date": "2018-01-01",
-    "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 141, Issue 4, 2018."
-  },
-  {
-    "id": "legacy-publications-C45",
-    "title": "Control of a Relocatable Energy-Harvesting Autonomous Underwater Vehicle in a Spatiotemporally-Varying Gulf Stream Resource",
-    "authors": [
-      "Shamir Bin-Karim",
-      "Michael Muglia",
-      "Andre Mazzoleni",
-      "Chris Vermillion"
-    ],
-    "year": 2018,
-    "date": "2018-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2018 American Control Conference, Milwaukee, WI."
-  },
-  {
-    "id": "legacy-publications-J39",
-    "title": "A Comparative Assessment of Hierarchical Control Structures for Spatiotemporally-Varying Systems, with Application to Airborne Wind Energy",
-    "authors": [
-      "Alireza Bafandeh",
-      "Shamir Bin-Karim",
-      "Ali Baheri",
-      "Chris Vermillion"
-    ],
-    "year": 2018,
-    "date": "2018-01-01",
-    "type": "article",
-    "details": "Control Engineering Practice, Vol. 74, pp. 71-83, 2018."
-  },
-  {
-    "id": "legacy-publications-C46",
-    "title": "A Comparative Assessment of Economic Model Predictive Control Strategies for Fuel Economy Optimization of Heavy-Duty Trucks",
-    "authors": [
-      "Ben Groelke",
-      "John Borek",
-      "Christian Earnhardt",
-      "Jian Li",
-      "Stephen Geyer",
-      "Chris Vermillion"
-    ],
-    "year": 2018,
-    "date": "2018-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2018 American Control Conference, Milwaukee, WI."
-  },
-  {
     "id": "legacy-publications-C43",
     "title": "A Cascaded Multi-Rate Model Predictive Control and Reference Governor Approach for Real-Time Velocity Optimization in the Presence of Traffic",
     "authors": [
@@ -1696,18 +2023,116 @@
     "details": "Proceedings of AVEC 2018, Beijing, China."
   },
   {
+    "id": "legacy-publications-J35",
+    "title": "Spatiotemporal Optimization Through Gaussian Process-Based Model Predictive Control: A Case Study in Airborne Wind Energy",
+    "authors": [
+      "Shamir Bin-Karim",
+      "Alireza Bafandeh",
+      "Ali Baheri",
+      "Christopher Vermillion"
+    ],
+    "year": 2017,
+    "date": "2017-12-19",
+    "type": "article",
+    "doi": "10.1109/tcst.2017.2779428",
+    "url": "https://doi.org/10.1109/tcst.2017.2779428",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "27",
+    "issue": "2",
+    "pages": "798–805"
+  },
+  {
+    "id": "legacy-publications-J42",
+    "title": "Lab-Scale Experimental Characterization and Dynamic Scaling Assessment for Closed-Loop Crosswind Flight of Airborne Wind Energy Systems",
+    "authors": [
+      "Mitchell Cobb",
+      "Nihar Deodhar",
+      "Christopher Vermillion"
+    ],
+    "year": 2017,
+    "date": "2017-12-06",
+    "type": "article",
+    "doi": "10.1115/1.4038650",
+    "url": "https://doi.org/10.1115/1.4038650",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "140",
+    "issue": "7",
+    "pages": "",
+    "note": "Winner of the Rudolf Kalman Best Paper Award."
+  },
+  {
+    "id": "legacy-publications-C48",
+    "title": "Iterative learning-based waypoint optimization for repetitive path planning, with application to airborne wind energy systems",
+    "authors": [
+      "Mitchell Cobb",
+      "Kira L. Barton",
+      "Hosam K. Fathy",
+      "Chris Vermillion"
+    ],
+    "year": 2017,
+    "date": "2017-12-01",
+    "type": "conference-paper",
+    "doi": "10.1109/cdc.2017.8264051",
+    "url": "https://doi.org/10.1109/cdc.2017.8264051",
+    "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+    "volume": null,
+    "issue": null,
+    "pages": "2698–2704"
+  },
+  {
     "id": "legacy-publications-J43",
-    "title": "Real-Time Control Using Bayesian Optimization: A Case Study in Airborne Wind Energy Systems",
+    "title": "Real-time control using Bayesian optimization: A case study in airborne wind energy systems",
     "authors": [
       "Ali Baheri",
       "Shamir Bin-Karim",
       "Alireza Bafandeh",
+      "Christopher Vermillion"
+    ],
+    "year": 2017,
+    "date": "2017-10-12",
+    "type": "article",
+    "doi": "10.1016/j.conengprac.2017.09.007",
+    "url": "https://doi.org/10.1016/j.conengprac.2017.09.007",
+    "venue": "Control Engineering Practice",
+    "volume": "69",
+    "issue": null,
+    "pages": "131–140"
+  },
+  {
+    "id": "legacy-publications-J40",
+    "title": "Modeling, Control Design, and Combined Plant/Controller Optimization for an Energy-Harvesting Tethered Wing",
+    "authors": [
+      "Parvin Nikpoorparizi",
+      "Nihar Deodhar",
+      "Christopher Vermillion"
+    ],
+    "year": 2017,
+    "date": "2017-08-09",
+    "type": "article",
+    "doi": "10.1109/tcst.2017.2721361",
+    "url": "https://doi.org/10.1109/tcst.2017.2721361",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "26",
+    "issue": "4",
+    "pages": "1157–1169"
+  },
+  {
+    "id": "legacy-publications-C52",
+    "title": "Fused local-global control of spatiotemporally-varying systems: A case study in airborne wind energy",
+    "authors": [
+      "Alireza Bafandeh",
+      "Shamir Bin-Karim",
       "Chris Vermillion"
     ],
     "year": 2017,
-    "date": "2017-01-01",
-    "type": "article",
-    "details": "Control Engineering Practice, Vol. 69, pp. 131-140, 2017."
+    "date": "2017-08-01",
+    "type": "conference-paper",
+    "doi": "10.1109/ccta.2017.8062512",
+    "url": "https://doi.org/10.1109/ccta.2017.8062512",
+    "venue": "IEEE Conference on Control Technology and Applications (CCTA)",
+    "volume": null,
+    "issue": null,
+    "pages": "505–510"
   },
   {
     "id": "legacy-publications-C53",
@@ -1718,9 +2143,50 @@
       "Chris Vermillion"
     ],
     "year": 2017,
-    "date": "2017-01-01",
+    "date": "2017-07-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2017 IFAC World Congress, Toulouse, France."
+    "doi": "10.1016/j.ifacol.2017.08.1182",
+    "url": "https://doi.org/10.1016/j.ifacol.2017.08.1182",
+    "venue": "IFAC-PapersOnLine",
+    "volume": "50",
+    "issue": "1",
+    "pages": "11965–11971"
+  },
+  {
+    "id": "legacy-publications-C54",
+    "title": "Constraint Enforcement for a Lighter-than-Air Wind-Energy System: An Application of Reference Governors with Chance Constraints",
+    "authors": [
+      "Uros V. Kalabic",
+      "Christopher Vermillion",
+      "Ilya V. Kolmanovsky"
+    ],
+    "year": 2017,
+    "date": "2017-07-01",
+    "type": "conference-paper",
+    "doi": "10.1016/j.ifacol.2017.08.1962",
+    "url": "https://doi.org/10.1016/j.ifacol.2017.08.1962",
+    "venue": "IFAC-PapersOnLine",
+    "volume": "50",
+    "issue": "1",
+    "pages": "13258–13263"
+  },
+  {
+    "id": "legacy-publications-J44",
+    "title": "Experimentally Infused Plant and Controller Optimization Using Iterative Design of Experiments—Theoretical Framework and Airborne Wind Energy Case Study",
+    "authors": [
+      "Nihar Deodhar",
+      "Joseph Deese",
+      "Christopher Vermillion"
+    ],
+    "year": 2017,
+    "date": "2017-06-09",
+    "type": "article",
+    "doi": "10.1115/1.4037014",
+    "url": "https://doi.org/10.1115/1.4037014",
+    "venue": "Journal of Dynamic Systems Measurement and Control",
+    "volume": "140",
+    "issue": "1",
+    "pages": ""
   },
   {
     "id": "legacy-publications-J45",
@@ -1729,41 +2195,74 @@
       "Nihar Deodhar",
       "Alireza Bafandeh",
       "Joe Deese",
-      "Tim Muyimbwa",
-      "Chris Vermillion",
-      "Peter Tkacik"
+      "Brian M. Smith",
+      "Timothy Muyimbwa",
+      "Christopher Vermillion",
+      "Peter Thomas Tkacik"
     ],
     "year": 2017,
-    "date": "2017-01-01",
+    "date": "2017-05-11",
     "type": "article",
-    "details": "AIAA Journal, Vol. 55, Issue 6, pp. 1823-1832, 2017."
+    "doi": "10.2514/1.j054407",
+    "url": "https://doi.org/10.2514/1.j054407",
+    "venue": "AIAA Journal",
+    "volume": "55",
+    "issue": "6",
+    "pages": "1823–1832"
   },
   {
-    "id": "legacy-publications-J42",
-    "title": "Lab-Scale Experimental Characterization and Dynamic Scaling Assessment for Closed-Loop Crosswind Flight of Airborne Wind Energy Systems",
+    "id": "legacy-publications-C56",
+    "title": "Insights from an experimental study on the crosswind flight of a lab-scale buoyant air turbine",
     "authors": [
+      "Michelle A. Kehs",
       "Mitchell Cobb",
-      "Nihar Deodhar",
+      "Hosam K. Fathy",
       "Chris Vermillion"
     ],
     "year": 2017,
-    "date": "2017-01-01",
-    "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 140, Issue 7, 2017, Winner of the Rudolf Kalman Best Paper Award."
-  },
-  {
-    "id": "legacy-publications-C48",
-    "title": "Iterative Learning-Based Waypoint Optimization for Repetitive Path Planning, with Application to Airborne Wind Energy Systems",
-    "authors": [
-      "Mitchell Cobb",
-      "Kira Barton",
-      "Hosam Fathy",
-      "Chris Vermillion"
-    ],
-    "year": 2017,
-    "date": "2017-01-01",
+    "date": "2017-05-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2017 IEEE Conference on Decision and Control, Melbourne, Australia."
+    "doi": "10.23919/acc.2017.7963809",
+    "url": "https://doi.org/10.23919/acc.2017.7963809",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "5494–5499"
+  },
+  {
+    "id": "legacy-publications-C55",
+    "title": "Altitude optimization of Airborne Wind Energy systems: A Bayesian Optimization approach",
+    "authors": [
+      "Ali Baheri",
+      "Christopher Vermillion"
+    ],
+    "year": 2017,
+    "date": "2017-05-01",
+    "type": "conference-paper",
+    "doi": "10.23919/acc.2017.7963143",
+    "url": "https://doi.org/10.23919/acc.2017.7963143",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "1365–1370"
+  },
+  {
+    "id": "legacy-publications-J41",
+    "title": "Online Energy Maximization of an Airborne Wind Energy Turbine in Simulated Periodic Flight",
+    "authors": [
+      "Michelle A. Kehs",
+      "Chris Vermillion",
+      "Hosam K. Fathy"
+    ],
+    "year": 2017,
+    "date": "2017-02-23",
+    "type": "article",
+    "doi": "10.1109/tcst.2017.2665553",
+    "url": "https://doi.org/10.1109/tcst.2017.2665553",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "26",
+    "issue": "2",
+    "pages": "393–403"
   },
   {
     "id": "legacy-publications-C50",
@@ -1779,46 +2278,6 @@
     "details": "Proceedings of the 2017 ASME Dynamic Systems and Control Conference, Washington, DC."
   },
   {
-    "id": "legacy-publications-C56",
-    "title": "Insights from an Experimental Study on the Crosswind Flight of a Lab-scale Buoyant Air Turbine",
-    "authors": [
-      "Michelle Kehs",
-      "Mitchell Cobb",
-      "Hosam Fathy",
-      "Chris Vermillion"
-    ],
-    "year": 2017,
-    "date": "2017-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2017 American Control Conference, Seattle, WA."
-  },
-  {
-    "id": "legacy-publications-C52",
-    "title": "Fused Local-Global Control of Spatiotemporally-Varying Systems: A Case Study in Airborne Wind Energy",
-    "authors": [
-      "Alireza Bafandeh",
-      "Shamir Bin-Karim",
-      "Chris Vermillion"
-    ],
-    "year": 2017,
-    "date": "2017-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2017 IEEE Conference on Control Technology and Applications, Kohala Coast, HI."
-  },
-  {
-    "id": "legacy-publications-J44",
-    "title": "Experimenally-Infused Plant and Controller Optimization Using Iterative Design of Experiments – Theoretical Framework and Airborne Wind Energy Case Study",
-    "authors": [
-      "Nihar Deodhar",
-      "Joseph Deese",
-      "Chris Vermillion"
-    ],
-    "year": 2017,
-    "date": "2017-01-01",
-    "type": "article",
-    "details": "ASME Journal of Dynamic Systems, Measurement, and Control, Vol. 140, Issue 1, 2017."
-  },
-  {
     "id": "legacy-publications-C49",
     "title": "Context-Dependent Bayesian Optimization in Real-Time Control; A Case Study in Airborne Wind Energy Systems",
     "authors": [
@@ -1829,19 +2288,6 @@
     "date": "2017-01-01",
     "type": "conference-paper",
     "details": "Proceedings of BayesOpt 2017, Long Beach, CA."
-  },
-  {
-    "id": "legacy-publications-C54",
-    "title": "Constraint Enforcement for a Lighter-Than-Air Wind Energy System: An Application of Reference Governors with Chance Constraints",
-    "authors": [
-      "Uros Kalabic",
-      "Chris Vermillion",
-      "Ilya Kolmanovsky"
-    ],
-    "year": 2017,
-    "date": "2017-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2017 IFAC World Congress, Toulouse, France."
   },
   {
     "id": "legacy-publications-C51",
@@ -1857,53 +2303,93 @@
     "details": "Proceedings of the 2017 ASME Dynamic Systems and Control Conference, Washington, DC."
   },
   {
-    "id": "legacy-publications-C55",
-    "title": "Altitude Optimization of Airborne Wind Energy Systems: A Bayesian Optimization Approach",
-    "authors": [
-      "Ali Baheri",
-      "Chris Vermillion"
-    ],
-    "year": 2017,
-    "date": "2017-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2017 American Control Conference, Seattle, WA."
-  },
-  {
     "id": "legacy-publications-J46",
-    "title": "Altitude Optimization of Airborne Wind Energy Systems via Switched Extremum Seeking – Design, Analysis, and Economic Assessment",
+    "title": "Altitude Optimization of Airborne Wind Energy Systems via Switched Extremum Seeking—Design, Analysis, and Economic Assessment",
     "authors": [
       "Alireza Bafandeh",
       "Chris Vermillion"
     ],
-    "year": 2017,
-    "date": "2017-01-01",
+    "year": 2016,
+    "date": "2016-12-19",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 25, Issue 6, pp. 2022-2033, 2017."
+    "doi": "10.1109/tcst.2016.2632534",
+    "url": "https://doi.org/10.1109/tcst.2016.2632534",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "25",
+    "issue": "6",
+    "pages": "2022–2033"
   },
   {
     "id": "legacy-publications-C57",
-    "title": "Spatio-Temporal Optimization Through Model Predictive Control: A Case Study in Airborne Wind Energy",
+    "title": "Spatio-temporal optimization through model predictive control: A case study in airborne wind energy",
     "authors": [
       "Shamir Bin-Karim",
       "Alireza Bafandeh",
-      "Chris Vermillion"
+      "Christopher Vermillion"
     ],
     "year": 2016,
-    "date": "2016-01-01",
+    "date": "2016-12-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2016 IEEE Conference on Decision and Control, Las Vegas, NV."
+    "doi": "10.1109/cdc.2016.7798913",
+    "url": "https://doi.org/10.1109/cdc.2016.7798913",
+    "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+    "volume": null,
+    "issue": null,
+    "pages": "4239–4244"
+  },
+  {
+    "id": "legacy-publications-C59",
+    "title": "Disturbance and Performance-Weighted Iterative Learning Control With Application to Modulated Tool Path-Based Manufacturing",
+    "authors": [
+      "Christopher DiMarco",
+      "Christopher Vermillion",
+      "John C. Ziegert"
+    ],
+    "year": 2016,
+    "date": "2016-10-12",
+    "type": "conference-paper",
+    "doi": "10.1115/dscc2016-9898",
+    "url": "https://doi.org/10.1115/dscc2016-9898",
+    "venue": "Volume 2: Mechatronics; Mechatronics and Controls in Advanced Manufacturing; Modeling and Control of Automotive Systems and Combustion Engines; Modeling and Validation; Motion and Vibration Control Applications; Multi-Agent and Networked Systems; Path Planning and Motion Control; Robot Manipulators; Sensors and Actuators; Tracking Control Systems; Uncertain Systems and Robustness; Unmanned, Ground and Surface Robotics; Vehicle Dynamic Controls; Vehicle Dynamics and Traffic Control",
+    "volume": null,
+    "issue": null,
+    "pages": ""
   },
   {
     "id": "legacy-publications-C62",
-    "title": "Real-Time Altitude Optimization of Airborne Wind Energy Systems Using Lyapunov-Based Switched Extremum Seeking Control",
+    "title": "Real-time altitude optimization of airborne wind energy systems using Lyapunov-based switched extremum seeking control",
     "authors": [
       "Alireza Bafandeh",
       "Chris Vermillion"
     ],
     "year": 2016,
-    "date": "2016-01-01",
+    "date": "2016-07-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2016 American Control Conference, Boston, MA. Recipient of Best Presentation in Session Award (specific to the American Control Conference)."
+    "doi": "10.1109/acc.2016.7526144",
+    "url": "https://doi.org/10.1109/acc.2016.7526144",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": "18",
+    "issue": null,
+    "pages": "4990–4995",
+    "note": "Recipient of the American Control Conference Best Presentation in Session Award."
+  },
+  {
+    "id": "legacy-publications-C61",
+    "title": "Combined plant and controller performance analysis and optimization for an energy-harvesting tethered wing",
+    "authors": [
+      "Parvin Nikpoorparizi",
+      "Nihar Deodhar",
+      "Christopher Vermillion"
+    ],
+    "year": 2016,
+    "date": "2016-07-01",
+    "type": "conference-paper",
+    "doi": "10.1109/acc.2016.7525564",
+    "url": "https://doi.org/10.1109/acc.2016.7525564",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": "4",
+    "issue": null,
+    "pages": "4089–4094"
   },
   {
     "id": "legacy-publications-C58",
@@ -1917,32 +2403,6 @@
     "date": "2016-01-01",
     "type": "conference-paper",
     "details": "Proceedings of the 2016 ASME Dynamic Systems and Control Conference, Minneapolis, MN."
-  },
-  {
-    "id": "legacy-publications-C59",
-    "title": "Disturbance & Performance-Weighted Iterative Learning Control with Application to Modulated Tool Path-Based Manufacturing",
-    "authors": [
-      "Chris DiMarco",
-      "Chris Vermillion",
-      "John Ziegert"
-    ],
-    "year": 2016,
-    "date": "2016-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2016 ASME Dynamic Systems and Control Conference, Minneapolis, MN."
-  },
-  {
-    "id": "legacy-publications-C61",
-    "title": "Combined Plant and Controller Analysis and Optimization for an Energy-Harvesting Tethered Wing",
-    "authors": [
-      "Parvin Nikpoorparizi",
-      "Nihar Deodhar",
-      "Chris Vermillion"
-    ],
-    "year": 2016,
-    "date": "2016-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2016 American Control Conference, Boston, MA."
   },
   {
     "id": "legacy-publications-C60",
@@ -1960,14 +2420,55 @@
     "id": "legacy-publications-C63",
     "title": "Maximizing Average Power Output of an Airborne Wind Energy Generator Under Parametric Uncertainties",
     "authors": [
-      "Michelle Kehs",
-      "Hosam Fathy",
-      "Chris Vermillion"
+      "Michelle A. Kehs",
+      "Chris Vermillion",
+      "Hosam K. Fathy"
     ],
     "year": 2015,
-    "date": "2015-01-01",
+    "date": "2015-10-28",
     "type": "conference-paper",
-    "details": "Proceedings of the 2015 ASME Dynamic Systems and Control Conference, Columbus, OH."
+    "doi": "10.1115/dscc2015-9764",
+    "url": "https://doi.org/10.1115/dscc2015-9764",
+    "venue": "Volume 2: Diagnostics and Detection; Drilling; Dynamics and Control of Wind Energy Systems; Energy Harvesting; Estimation and Identification; Flexible and Smart Structure Control; Fuels Cells/Energy Storage; Human Robot Interaction; HVAC Building Energy Management; Industrial Applications; Intelligent Transportation Systems; Manufacturing; Mechatronics; Modelling and Validation; Motion and Vibration Control Applications",
+    "volume": null,
+    "issue": null,
+    "pages": "V002T21A001"
+  },
+  {
+    "id": "legacy-publications-J47",
+    "title": "Exponential and sigmoid-interpolated machining trajectories",
+    "authors": [
+      "Christopher DiMarco",
+      "John C. Ziegert",
+      "Christopher Vermillion"
+    ],
+    "year": 2015,
+    "date": "2015-08-08",
+    "type": "article",
+    "doi": "10.1016/j.jmsy.2015.04.007",
+    "url": "https://doi.org/10.1016/j.jmsy.2015.04.007",
+    "venue": "Journal of Manufacturing Systems",
+    "volume": "37",
+    "issue": null,
+    "pages": "535–541"
+  },
+  {
+    "id": "legacy-publications-C65",
+    "title": "A case study in experimentally-infused plant and controller optimization for airborne wind energy systems",
+    "authors": [
+      "Nihar Deodhar",
+      "Chris Vermillion",
+      "Peter Thomas Tkacik"
+    ],
+    "year": 2015,
+    "date": "2015-07-01",
+    "type": "conference-paper",
+    "doi": "10.1109/acc.2015.7171087",
+    "url": "https://doi.org/10.1109/acc.2015.7171087",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "2371–2376"
   },
   {
     "id": "legacy-publications-C66",
@@ -1984,19 +2485,6 @@
     "details": "Proceedings of the 2015 AIAA Lighter-Than-Air Systems Conference (Part of Aviation 2015)."
   },
   {
-    "id": "legacy-publications-J47",
-    "title": "Exponential and Sigmoid-Interpolated Machining Strategies",
-    "authors": [
-      "Christopher DiMarco",
-      "John Ziegert",
-      "Chris Vermillion"
-    ],
-    "year": 2015,
-    "date": "2015-01-01",
-    "type": "article",
-    "details": "SME Journal of Manufacturing Systems, Vol. 37, Part 2, pp.535-541, 2015."
-  },
-  {
     "id": "legacy-publications-C64",
     "title": "Exponential and Sigmoid-Interpolated Machining Strategies",
     "authors": [
@@ -2008,46 +2496,6 @@
     "date": "2015-01-01",
     "type": "conference-paper",
     "details": "Proceedings of the 2015 SME North American Manufacturing Research Conference. Recipient of the NARMC Outstanding Paper Award."
-  },
-  {
-    "id": "legacy-publications-C65",
-    "title": "A Case Study in Experimentally-Infused Plant and Controller Optimization for Airborne Wind Energy Systems",
-    "authors": [
-      "Nihar Deodhar",
-      "Chris Vermillion",
-      "Peter Tkacik"
-    ],
-    "year": 2015,
-    "date": "2015-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2015 American Control Conference, Chicago, IL."
-  },
-  {
-    "id": "legacy-publications-J48",
-    "title": "Stable Hierarchical Model Predictive Control Using an Inner Loop Reference Model and λ-Contractive Terminal Constraint Sets",
-    "authors": [
-      "Chris Vermillion",
-      "Amor Menezes",
-      "Ilya Kolmanovsky"
-    ],
-    "year": 2014,
-    "date": "2014-01-01",
-    "type": "article",
-    "details": "Automatica, Vol. 50, Issue 1, pp. 92-99, 2014."
-  },
-  {
-    "id": "legacy-publications-J49",
-    "title": "Model-Based Plant Design and Hierarchical Control of a Prototype Lighter-Than-Air Wind Energy System, with Experimental Flight Test Results",
-    "authors": [
-      "Chris Vermillion",
-      "Trey Grunnagle",
-      "Ronny Lim",
-      "Ilya Kolmanovsky"
-    ],
-    "year": 2014,
-    "date": "2014-01-01",
-    "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 22, Issue 2, pp. 531-542, 2014."
   },
   {
     "id": "legacy-publications-C68",
@@ -2076,17 +2524,76 @@
     "details": "Proceedings of the 2014 ASME Dynamic Systems and Control Conference, San Antonio, TX."
   },
   {
-    "id": "legacy-publications-C70",
-    "title": "Reference Governor Design for Computationally Efficient Attitude and Tether Tension Constraint Enforcement on a Lighter-Than-Air Wind Energy System",
+    "id": "legacy-publications-J48",
+    "title": "Stable hierarchical model predictive control using an inner loop reference model and λ -contractive terminal constraint sets",
     "authors": [
-      "Uros Kalabic",
       "Chris Vermillion",
-      "Ilya Kolmanovsky"
+      "Amor A. Menezes",
+      "Ilya V. Kolmanovsky"
     ],
     "year": 2013,
-    "date": "2013-01-01",
+    "date": "2013-11-01",
+    "type": "article",
+    "doi": "10.1016/j.automatica.2013.10.009",
+    "url": "https://doi.org/10.1016/j.automatica.2013.10.009",
+    "venue": "Automatica",
+    "volume": "50",
+    "issue": "1",
+    "pages": "92–99"
+  },
+  {
+    "id": "legacy-publications-J50",
+    "title": "Electricity in the Air: Tethered Wind Energy Systems",
+    "authors": [
+      "Chris Vermillion",
+      "Lorenzo Fagiano"
+    ],
+    "year": 2013,
+    "date": "2013-09-01",
+    "type": "article",
+    "doi": "10.1115/1.2013-sep-5",
+    "url": "https://doi.org/10.1115/1.2013-sep-5",
+    "venue": "Mechanical Engineering",
+    "volume": "135",
+    "issue": "09",
+    "pages": "S13–S21"
+  },
+  {
+    "id": "legacy-publications-C70",
+    "title": "Reference governor design for computationally efficient attitude and tether tension constraint enforcement on a lighter-than-air wind energy system",
+    "authors": [
+      "Uros V. Kalabic",
+      "Chris Vermillion",
+      "Ilya V. Kolmanovsky"
+    ],
+    "year": 2013,
+    "date": "2013-07-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2013 European Control Conference, Zurich, Switzerland."
+    "doi": "10.23919/ecc.2013.6669490",
+    "url": "https://doi.org/10.23919/ecc.2013.6669490",
+    "venue": "European Control Conference (ECC)",
+    "volume": null,
+    "issue": null,
+    "pages": "1004–1010"
+  },
+  {
+    "id": "legacy-publications-J49",
+    "title": "Model-Based Plant Design and Hierarchical Control of a Prototype Lighter-Than-Air Wind Energy System, With Experimental Flight Test Results",
+    "authors": [
+      "Chris Vermillion",
+      "Trey Grunnagle",
+      "Ronny Salim Lim",
+      "Ilya V. Kolmanovsky"
+    ],
+    "year": 2013,
+    "date": "2013-06-19",
+    "type": "article",
+    "doi": "10.1109/tcst.2013.2263505",
+    "url": "https://doi.org/10.1109/tcst.2013.2263505",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "22",
+    "issue": "2",
+    "pages": "531–542"
   },
   {
     "id": "legacy-publications-1",
@@ -2099,19 +2606,12 @@
     "year": 2013,
     "date": "2013-01-01",
     "type": "book-chapter",
-    "details": "In Airborne Wind Energy, Springer, September, 2013."
-  },
-  {
-    "id": "legacy-publications-J50",
-    "title": "Electricity in the Air: Tethered Wind Energy Systems",
-    "authors": [
-      "Chris Vermillion",
-      "Lorenzo Fagiano"
-    ],
-    "year": 2013,
-    "date": "2013-01-01",
-    "type": "article",
-    "details": "ASME Dynamic Systems and Control Magazine, pp. S14–S21, 2013."
+    "doi": "10.1007/978-3-642-39965-7_30",
+    "url": "https://doi.org/10.1007/978-3-642-39965-7_30",
+    "venue": "Green energy and technology",
+    "volume": null,
+    "issue": null,
+    "pages": "501–514"
   },
   {
     "id": "legacy-publications-C69",
@@ -2138,30 +2638,41 @@
     "details": "Proceedings of the 2013 Renewable Power Generation Conference, Beijing, China."
   },
   {
+    "id": "legacy-publications-C73",
+    "title": "Modeling and control design for a prototype lighter-than-air wind energy system",
+    "authors": [
+      "Christopher Vermillion",
+      "Trey Grunnagle",
+      "Ilya V. Kolmanovsky"
+    ],
+    "year": 2012,
+    "date": "2012-06-01",
+    "type": "conference-paper",
+    "doi": "10.1109/acc.2012.6315434",
+    "url": "https://doi.org/10.1109/acc.2012.6315434",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "5813–5818",
+    "note": "Recipient of the American Control Conference Best Presentation in Session Award."
+  },
+  {
     "id": "legacy-publications-J51",
-    "title": "Robust Control of Modular Systems Using an Inner Loop Reference Model and µ Synthesis Techniques",
+    "title": "Robust modular control system design using an inner‐loop reference model and μ synthesis techniques",
     "authors": [
       "Chris Vermillion",
       "Jing Sun",
-      "Ken Butts"
+      "Kenneth Butts"
     ],
     "year": 2012,
-    "date": "2012-01-01",
+    "date": "2012-05-10",
     "type": "article",
-    "details": "International Journal of Robust and Nonlinear Control, Published online May, 2012."
-  },
-  {
-    "id": "legacy-publications-C73",
-    "title": "Modeling and Control Design for a Prototype Lighter-Than-Air Wind Energy System",
-    "authors": [
-      "Chris Vermillion",
-      "Trey Grunnagle",
-      "Ilya Kolmanovsky"
-    ],
-    "year": 2012,
-    "date": "2012-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2012 American Control Conference, Montreal, QC. Recipient of Best Presentation in Session Award (specific to the American Control Conference)."
+    "doi": "10.1002/rnc.2822",
+    "url": "https://doi.org/10.1002/rnc.2822",
+    "venue": "International Journal of Robust and Nonlinear Control",
+    "volume": "23",
+    "issue": "12",
+    "pages": "1338–1359"
   },
   {
     "id": "legacy-publications-C72",
@@ -2179,42 +2690,75 @@
   },
   {
     "id": "legacy-publications-C74",
-    "title": "Stable Hierarchical Model Predictive Control Using an Inner Loop Reference Model",
+    "title": "Stable Hierarchical Model Predictive Control Using an Inner Loop Reference Model*",
     "authors": [
       "Chris Vermillion",
-      "Amor Menezes",
-      "Ilya Kolmanovsky"
+      "Amor A. Menezes",
+      "Ilya V. Kolmanovsky"
     ],
     "year": 2011,
     "date": "2011-01-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2011 International Federation of Automatic Control (IFAC) World Congress, Milan, Italy."
+    "doi": "10.3182/20110828-6-it-1002.02733",
+    "url": "https://doi.org/10.3182/20110828-6-it-1002.02733",
+    "venue": "IFAC Proceedings Volumes",
+    "volume": "44",
+    "issue": "1",
+    "pages": "9278–9283"
   },
   {
     "id": "legacy-publications-J52",
-    "title": "Predictive Control Allocation for a Thermal Management System Based on an Inner Loop Reference Model – Design, Analysis, and Experimental Results",
+    "title": "Predictive Control Allocation for a Thermal Management System Based on an Inner Loop Reference Model—Design, Analysis, and Experimental Results",
     "authors": [
       "Chris Vermillion",
       "Jing Sun",
-      "Ken Butts"
+      "Kenneth Butts"
     ],
     "year": 2010,
-    "date": "2010-01-01",
+    "date": "2010-07-21",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 19, Issue 4, pp. 772-781, July, 2010."
+    "doi": "10.1109/tcst.2010.2053370",
+    "url": "https://doi.org/10.1109/tcst.2010.2053370",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "19",
+    "issue": "4",
+    "pages": "772–781"
   },
   {
     "id": "legacy-publications-C75",
-    "title": "Model Predictive Engine Torque Control with Real-Time Driver-in-the-Loop Simulation Results",
+    "title": "Model predictive engine torque control with real-time driver-in-the-loop simulation results",
     "authors": [
       "Chris Vermillion",
-      "Ken Butts",
+      "Kenneth Butts",
       "Kevin Reidy"
     ],
     "year": 2010,
-    "date": "2010-01-01",
+    "date": "2010-06-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2010 American Control Conference, Baltimore, MD."
+    "doi": "10.1109/acc.2010.5531241",
+    "url": "https://doi.org/10.1109/acc.2010.5531241",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "1459–1464"
+  },
+  {
+    "id": "legacy-publications-C76",
+    "title": "A comparative analysis of electronic pedal algorithms using a driver-in-the-loop simulator and system identification of driver behavior",
+    "authors": [
+      "Ryan Boris",
+      "Chris Vermillion",
+      "Kenneth Butts"
+    ],
+    "year": 2010,
+    "date": "2010-06-01",
+    "type": "conference-paper",
+    "doi": "10.1109/acc.2010.5531117",
+    "url": "https://doi.org/10.1109/acc.2010.5531117",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "682–687"
   },
   {
     "id": "legacy-publications-C77",
@@ -2228,69 +2772,76 @@
     "details": "2010 Workshop on Identification for Automotive Systems, Linz, Austria."
   },
   {
-    "id": "legacy-publications-C76",
-    "title": "A Comparative Analysis of Electronic Pedal Algorithms Using a Driver-in-the-Loop Simulator and System Identification of Driver Behavior",
-    "authors": [
-      "Ryan Boris",
-      "Chris Vermillion",
-      "Ken Butts"
-    ],
-    "year": 2010,
-    "date": "2010-01-01",
-    "type": "conference-paper",
-    "details": "Proceedings of the 2010 American Control Conference, Baltimore, MD."
-  },
-  {
     "id": "legacy-publications-J53",
     "title": "Modeling, Control Design, and Experimental Validation of an Overactuated Thermal Management System for Engine Dynamometer Applications",
     "authors": [
-      "Chris Vermillion",
+      "Christopher Vermillion",
       "Jing Sun",
-      "Ken Butts"
+      "Kenneth Butts"
     ],
     "year": 2009,
-    "date": "2009-01-01",
+    "date": "2009-01-14",
     "type": "article",
-    "details": "IEEE Transactions on Control Systems Technology, Vol. 17, Issue, 3, pp. 540-551, May, 2009."
+    "doi": "10.1109/tcst.2008.2001267",
+    "url": "https://doi.org/10.1109/tcst.2008.2001267",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": "17",
+    "issue": "3",
+    "pages": "540–551"
   },
   {
     "id": "legacy-publications-C78",
-    "title": "Model Predictive Control Allocation – Design and Experimental Results on a Thermal Management System",
+    "title": "Model predictive control allocation - Design and experimental results on a thermal management system",
     "authors": [
       "Chris Vermillion",
       "Jing Sun",
-      "Ken Butts"
+      "Kenneth Butts"
     ],
     "year": 2009,
     "date": "2009-01-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2009 American Control Conference, St. Louis, MO."
+    "doi": "10.1109/acc.2009.5160203",
+    "url": "https://doi.org/10.1109/acc.2009.5160203",
+    "venue": "Proceedings of the ... American Control Conference/Proceedings of the American Control Conference",
+    "volume": null,
+    "issue": null,
+    "pages": "1365–1370"
   },
   {
     "id": "legacy-publications-C79",
-    "title": "Performance Enhancement of Modular Control Systems Using µ Synthesis",
+    "title": "Performance enhancement of modular control systems using µ synthesis",
     "authors": [
       "Chris Vermillion",
       "Jing Sun",
-      "Ken Butts"
+      "Kenneth Butts"
     ],
     "year": 2008,
     "date": "2008-01-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2008 IEEE Conference on Decision and Control, Cancun, Mexico."
+    "doi": "10.1109/cdc.2008.4738997",
+    "url": "https://doi.org/10.1109/cdc.2008.4738997",
+    "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+    "volume": "5",
+    "issue": null,
+    "pages": "327–332"
   },
   {
     "id": "legacy-publications-C80",
-    "title": "Model Predictive Control Allocation for Overactuated Systems – Stability and Performance",
+    "title": "Model predictive control allocation for overactuated systems - stability and performance",
     "authors": [
       "Chris Vermillion",
       "Jing Sun",
-      "Ken Butts"
+      "Kenneth Butts"
     ],
     "year": 2007,
     "date": "2007-01-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2007 IEEE Conference on Decision and Control, New Orleans, LA."
+    "doi": "10.1109/cdc.2007.4434722",
+    "url": "https://doi.org/10.1109/cdc.2007.4434722",
+    "venue": "Proceedings of the IEEE Conference on Decision & Control, including the Symposium on Adaptive Processes",
+    "volume": null,
+    "issue": null,
+    "pages": "1251–1256"
   },
   {
     "id": "legacy-publications-C81",
@@ -2312,12 +2863,17 @@
     "authors": [
       "Chris Vermillion",
       "Jing Sun",
-      "Ken Butts",
+      "Kenneth Butts",
       "Andy Hall"
     ],
     "year": 2006,
-    "date": "2006-01-01",
+    "date": "2006-10-01",
     "type": "conference-paper",
-    "details": "Proceedings of the 2006 IEEE Conference on Control Applications, Munich, Germany."
+    "doi": "10.1109/cca.2006.286181",
+    "url": "https://doi.org/10.1109/cca.2006.286181",
+    "venue": "The proceedings of the IEEE Conference on Control Applications/The proceedings of the ... IEEE Conference on Control Applications",
+    "volume": null,
+    "issue": null,
+    "pages": "2048–2053"
   }
 ]
