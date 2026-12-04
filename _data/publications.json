@@ -1,5 +1,23 @@
 [
   {
+    "id": "https://openalex.org/W7222438319",
+    "doi": "10.48550/arxiv.2610.20875",
+    "title": "Optimally Trading Energy for Information through Speed Trajectory Optimization of Sustainably Powered Mobile Robots",
+    "authors": [
+      "Kavin Govindarajan",
+      "Dimitra Panagou",
+      "Chris Vermillion"
+    ],
+    "year": 2026,
+    "date": "2026-10-14",
+    "type": "preprint",
+    "venue": "arXiv",
+    "volume": null,
+    "issue": null,
+    "pages": "",
+    "url": "https://doi.org/10.48550/arxiv.2610.20875"
+  },
+  {
     "id": "https://openalex.org/W7161992070",
     "doi": "10.1016/j.eswa.2026.132905",
     "title": "Multi-agent reinforcement learning for energy-efficient heterogeneous platooning",
@@ -39,6 +57,29 @@
     "issue": "4",
     "pages": "",
     "url": "https://doi.org/10.1115/1.4070774"
+  },
+  {
+    "id": "https://openalex.org/W7222735374",
+    "doi": "10.1109/tcst.2026.3751724",
+    "title": "Clarity-Driven Adaptive Mission Planning for a Solar-Powered Autonomous Surface Vessel",
+    "authors": [
+      "Kavin Govindarajan",
+      "Kaleb Ben Naveed",
+      "David Li",
+      "Devansh R. Agrawal",
+      "Mary Maceda",
+      "Matthew J. Bryant",
+      "Dimitra Panagou",
+      "Chris Vermillion"
+    ],
+    "year": 2026,
+    "date": "2026-01-01",
+    "type": "article",
+    "venue": "IEEE Transactions on Control Systems Technology",
+    "volume": null,
+    "issue": null,
+    "pages": "1–14",
+    "url": "https://doi.org/10.1109/tcst.2026.3751724"
   },
   {
     "id": "https://openalex.org/W4417266159",
