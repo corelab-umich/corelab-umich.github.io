@@ -4,24 +4,23 @@ permalink: /publications/
 source_url: https://corelab.engin.umich.edu/products-of-research/publications/
 ---
 <h1>Publications</h1>
-<p><a href="https://scholar.google.com/citations?user=rewzRSkAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a></p>
+<nav class="bibliography-nav" aria-label="Publication categories">
+  <a href="#journals">Journals &amp; magazines</a>
+  <a href="#conferences">Conferences</a>
+  <a href="#chapters">Book chapters</a>
+  <a href="#preprints">Preprints</a>
+  <a href="https://scholar.google.com/citations?user=rewzRSkAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar ↗</a>
+</nav>
 
-<h2>Book Chapters</h2>
-{% for publication in site.data.publications %}
-  {% if publication.type == 'book-chapter' %}{% include publication.html publication=publication %}{% endif %}
-{% endfor %}
-
-<h2>Journal/Magazine Publications</h2>
-{% for publication in site.data.publications %}
-  {% if publication.type == 'article' or publication.type == 'review' %}{% include publication.html publication=publication %}{% endif %}
-{% endfor %}
-
-<h2>Conference Publications</h2>
-{% for publication in site.data.publications %}
-  {% if publication.type == 'conference-paper' or publication.type == 'proceedings-article' %}{% include publication.html publication=publication %}{% endif %}
-{% endfor %}
-
-<h2>Preprints</h2>
-{% for publication in site.data.publications %}
-  {% if publication.type == 'preprint' %}{% include publication.html publication=publication %}{% endif %}
-{% endfor %}
+{% assign journals = site.data.publications | where: "type", "article" %}
+{% assign reviews = site.data.publications | where: "type", "review" %}
+{% assign journals = journals | concat: reviews %}
+{% assign conferences = site.data.publications | where: "type", "conference-paper" %}
+{% assign proceedings = site.data.publications | where: "type", "proceedings-article" %}
+{% assign conferences = conferences | concat: proceedings %}
+{% assign chapters = site.data.publications | where: "type", "book-chapter" %}
+{% assign preprints = site.data.publications | where: "type", "preprint" %}
+{% include publication-section.html id="journals" title="Journal/Magazine Publications" entries=journals %}
+{% include publication-section.html id="conferences" title="Conference Publications" entries=conferences %}
+{% include publication-section.html id="chapters" title="Book Chapters" entries=chapters %}
+{% include publication-section.html id="preprints" title="Preprints" entries=preprints %}

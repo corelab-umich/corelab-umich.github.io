@@ -1,0 +1,25 @@
+{% assign sorted_entries = include.entries | sort: "date" | reverse %}
+{% assign years = sorted_entries | group_by: "year" %}
+{% assign latest = years | first %}
+<section class="bibliography-section" aria-labelledby="{{ include.id }}">
+  <h2 id="{{ include.id }}">{{ include.title }} <span class="bibliography-count">{{ sorted_entries.size }}</span></h2>
+  {% if latest %}
+    <h3 class="bibliography-year">{{ latest.name }}</h3>
+    {% for publication in latest.items %}
+      {% include publication.html publication=publication %}
+    {% endfor %}
+    {% if years.size > 1 %}
+      <details class="bibliography-archive">
+        <summary>Earlier publications <span class="bibliography-count">{{ sorted_entries.size | minus: latest.size }}</span></summary>
+        {% for year in years offset:1 %}
+          <details class="bibliography-year-group">
+            <summary>{{ year.name }} <span class="bibliography-count">{{ year.size }}</span></summary>
+            {% for publication in year.items %}
+              {% include publication.html publication=publication %}
+            {% endfor %}
+          </details>
+        {% endfor %}
+      </details>
+    {% endif %}
+  {% endif %}
+</section>
